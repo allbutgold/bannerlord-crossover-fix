@@ -139,3 +139,9 @@ The crash happened during module loading at startup, before any save was loaded.
 - After a force quit the game asks "Safe Mode?". Answer **No**; `launch.sh` clears the prompt for you.
 - Saves are never touched or committed. Steam Cloud syncs them, so don't move or delete save files while testing.
 - Two CrossOver copies on one Mac are easy to mix up: the scripts use `/Applications/CrossOver.app`, or `~/Applications/CrossOver.app` if there is none (override with `CX_APP=`).
+
+## License
+
+MIT, see [LICENSE](LICENSE). It covers the scripts, tools and documentation in this repository. The logs and
+screenshots in `evidence/` are output of the game and third-party software, included only to document the fixes.
+DXMT, CrossOver and the game's own files are not included and stay under their owners' terms.
