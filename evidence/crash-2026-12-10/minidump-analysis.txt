@@ -1,0 +1,100 @@
+HIT 0x6fffe4af0000 0x2790f C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\grGraniteDX11.dll
+exc tid 1704 0xc0000005 0x6fffe4b1790f
+params ['0x0', '0xffffffff00600701']
+112 modules
+0x43a0000 0x47c000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\4.5\mscorlib.dll
+0x4cd0000 0x80000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Drawing\4.0.0.0__b03f5f7f11d50a3a\System.Drawing.dll
+0x4d50000 0x110000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Core\4.0.0.0__b77a5c561934e089\System.Core.dll
+0x4e60000 0x2c4000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System\4.0.0.0__b77a5c561934e089\System.dll
+0x6190000 0x10000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\WineMono.I18N\4.0.0.0__0738eb9f132ed756\WineMono.I18N.dll
+0x63b0000 0x1a000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\WineMono.I18N.West\4.0.0.0__0738eb9f132ed756\WineMono.I18N.West.dll
+0x8590000 0xa000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Numerics.Vectors\4.0.0.0__b03f5f7f11d50a3a\System.Numerics.Vectors.dll
+0x85b0000 0x24000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Numerics\4.0.0.0__b77a5c561934e089\System.Numerics.dll
+0x8ec0000 0x30e000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Xml\4.0.0.0__b77a5c561934e089\System.Xml.dll
+0x9280000 0x24000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Net.Http\4.0.0.0__b03f5f7f11d50a3a\System.Net.Http.dll
+0x9340000 0x40000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\WineMono.Security\4.0.0.0__0738eb9f132ed756\WineMono.Security.dll
+0x9380000 0x32000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Configuration\4.0.0.0__b03f5f7f11d50a3a\System.Configuration.dll
+0x10000000 0x1c000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\4.5\Facades\netstandard.dll
+0x163d0000 0xec000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Runtime.Serialization\4.0.0.0__b77a5c561934e089\System.Runtime.Serialization.dll
+0x164c0000 0x20c000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Data\4.0.0.0__b77a5c561934e089\System.Data.dll
+0x6fffe4410000 0xaf000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\grGraniteQuartzFast.dll
+0x6fffe44d0000 0x173000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\msdia140.dll
+0x6fffe4660000 0x29000 C:\windows\system32\concrt140.dll
+0x6fffe46a0000 0x40f000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\GfeSDK.dll
+0x6fffe4ac0000 0x20000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\amd_ags_x64.dll
+0x6fffe4af0000 0x61000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\grGraniteDX11.dll
+0x6fffe4b70000 0x63000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\grGranite.dll
+0x6fffe4bf0000 0x81000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\grCore.dll
+0x6fffe4c90000 0x613000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\mono-2.0-sgen.dll
+0x6fffe52c0000 0xf000 C:\windows\system32\VCRUNTIME140_1.dll
+0x6fffe52e0000 0xd0000 C:\windows\system32\MSVCP140.dll
+0x6fffe53c0000 0x121e000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\EOSSDK-Win64-Shipping.dll
+0x6fffe65f0000 0x12000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\PhysXFoundation_64.dll
+0x6fffe6620000 0x38000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\PhysXCooking_64.dll
+0x6fffe6670000 0x14f000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\PhysXCommon_64.dll
+0x6fffe67d0000 0xc000 C:\windows\system32\VCRUNTIME140.dll
+0x6fffe67f0000 0x1bb000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\PhysX_64.dll
+0x6fffe69c0000 0xd000 C:\windows\system32\XINPUT9_1_0.dll
+0x6fffe69e0000 0xed3000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.Native.dll
+0x6fffe78d0000 0x451000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\d3dcompiler_47.dll
+0x6fffe7d40000 0x1c000 C:\windows\system32\d3d11.dll
+0x6fffe7d70000 0x17f000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\x86_64\libmono-btls-shared.dll
+0x6fffe7f00000 0x4c000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\steam_api64.dll
+0x6fffe7f60000 0x412000 Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\bin\libmono-2.0-x86_64.dll
+0x6fffe8390000 0x1d3000 C:\Program Files (x86)\Steam\gameoverlayrenderer64.dll
+0x6fffe8580000 0x37000 C:\windows\system32\mscoree.dll
+0x6fffe8960000 0x15000 C:\windows\Microsoft.NET\Framework64\v2.0.50727\fusion.dll
+0x6fffe92e0000 0x32000 C:\windows\system32\rsaenh.dll
+0x6fffea7d0000 0x13000 C:\windows\system32\xinput1_4.dll
+0x6fffea800000 0xd000 C:\windows\system32\winecoreaudio.drv
+0x6fffea9d0000 0x10000 C:\windows\system32\dxgi.dll
+0x6fffea9f0000 0xf000 C:\windows\system32\CFGMGR32.dll
+0x6fffeaa10000 0x2a000 C:\windows\system32\mmdevapi.dll
+0x6fffeaa70000 0x12000 C:\windows\system32\imagehlp.dll
+0x6fffeaaa0000 0x19ed000 C:\Program Files (x86)\Steam\steamclient64.dll
+0x6fffeca20000 0x1f000 C:\windows\system32\jsproxy.dll
+0x6fffeca50000 0x43000 C:\windows\system32\WINHTTP.dll
+0x6fffecab0000 0x28000 C:\windows\system32\WINTRUST.dll
+0x6fffecaf0000 0x75000 C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\dbghelp.dll
+0x6ffffa1a0000 0xf000 C:\windows\system32\Dwmapi.dll
+0x6ffffa820000 0xd000 C:\windows\system32\netutils.dll
+0x6ffffa840000 0x25000 C:\windows\system32\netapi32.dll
+0x6ffffa880000 0x13000 C:\windows\system32\MSV1_0.dll
+0x6ffffa8b0000 0x83000 C:\Program Files (x86)\Steam\vstdlib_s64.dll
+0x6ffffa950000 0xe000 C:\windows\system32\MSWSOCK.dll
+0x6ffffa970000 0x11000 C:\windows\system32\WSOCK32.dll
+0x6ffffaaa0000 0x20000 C:\windows\system32\Secur32.dll
+0x6ffffb760000 0x30c000 C:\Program Files (x86)\Steam\tier0_s64.dll
+0x6ffffba80000 0x11000 C:\windows\system32\HID.DLL
+0x6ffffcc90000 0x21000 C:\windows\system32\msacm32.dll
+0x6ffffccd0000 0xc1000 C:\windows\system32\WINMM.dll
+0x6ffffe4b0000 0xe000 C:\windows\system32\VERSION.dll
+0x6ffffe4d0000 0xb000 C:\windows\system32\PSAPI.DLL
+0x6ffffe4f0000 0xd9000 C:\windows\system32\OLEAUT32.dll
+0x6ffffe640000 0x1d000 C:\windows\system32\coml2.dll
+0x6ffffe670000 0x4f000 C:\windows\system32\combase.dll
+0x6ffffe6d0000 0xb7000 C:\windows\system32\ole32.dll
+0x6ffffe7a0000 0x36000 C:\windows\system32\uxtheme.dll
+0x6ffffe7f0000 0xf000 c:\windows\system32\winemac.drv
+0x6ffffe830000 0x19000 C:\windows\system32\bcrypt.dll
+0x6ffffe860000 0xd1000 C:\windows\system32\CRYPT32.dll
+0x6ffffe950000 0x17000 C:\windows\system32\shcore.dll
+0x6ffffe980000 0x4e000 C:\windows\system32\shlwapi.dll
+0x6ffffe9e0000 0x920000 C:\windows\system32\shell32.dll
+0x6fffff3d0000 0xe000 C:\windows\system32\nsi.dll
+0x6fffff3f0000 0x16000 C:\windows\system32\dnsapi.dll
+0x6fffff420000 0x2b000 C:\windows\system32\IPHLPAPI.DLL
+0x6fffff4d0000 0x1f000 C:\windows\system32\imm32.dll
+0x6fffff500000 0x3d000 C:\windows\system32\win32u.dll
+0x6fffff550000 0x81000 C:\windows\system32\gdi32.dll
+0x6fffff5f0000 0x1bb000 C:\windows\system32\user32.dll
+0x6fffff880000 0x74000 C:\windows\system32\setupapi.dll
+0x6fffff910000 0x84000 C:\windows\system32\rpcrt4.dll
+0x6fffff9b0000 0x28000 C:\windows\system32\WS2_32.dll
+0x6fffff9f0000 0xca000 C:\windows\system32\ucrtbase.dll
+0x6fffffad0000 0x20000 C:\windows\system32\sechost.dll
+0x6fffffb00000 0x9c000 C:\windows\system32\msvcrt.dll
+0x6fffffbb0000 0x42000 C:\windows\system32\advapi32.dll
+0x6fffffc10000 0x29a000 C:\windows\system32\kernelbase.dll
+0x6fffffec0000 0x62000 C:\windows\system32\kernel32.dll
+0x6ffffff40000 0xaa000 C:\windows\system32\ntdll.dll

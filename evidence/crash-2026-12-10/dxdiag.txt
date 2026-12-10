@@ -1,0 +1,18 @@
+------------------
+System Information
+------------------
+Time of this report: 12/10/2026, 12:02:54
+       Machine name: MACHINE
+   Operating System: Windows XP Professional
+           Language: English (Regional Setting: English)
+System Manufacturer: 
+       System Model: 
+               BIOS: 
+          Processor: VirtualApple @ 2.50GHz(12 CPUs), ~2400MHz
+             Memory: 18431MB RAM
+          Page File: 13460MB used, 5995MB available
+        Windows Dir: C:\windows
+    DirectX Version: = "DirectX 9.0c (4.09.0000.0904)
+DX Setup Parameters: Not present
+     DxDiag Version: 
+

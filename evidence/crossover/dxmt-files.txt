@@ -1,0 +1,16 @@
+/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/dxmt/x86_64-unix:
+total 62120
+drwxr-xr-x@ 3 user  staff        96 Sep 12  2025 .
+drwxr-xr-x@ 5 user  staff       160 Dec  2 23:39 ..
+-rwxr-xr-x@ 1 user  staff  31805040 Dec  2 23:39 winemetal.so
+
+/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/dxmt/x86_64-windows:
+total 24104
+drwxr-xr-x@ 8 user  staff      256 Dec  2 23:39 .
+drwxr-xr-x@ 5 user  staff      160 Dec  2 23:39 ..
+-rw-r--r--@ 1 user  staff  1531476 Dec  2 23:39 d3d10core.dll
+-rw-r--r--@ 1 user  staff  5350886 Dec  2 23:39 d3d11.dll
+-rw-r--r--@ 1 user  staff  1890058 Dec  2 23:39 dxgi.dll
+-rw-r--r--@ 1 user  staff  1905830 Dec  2 23:39 nvapi64.dll
+-rw-r--r--@ 1 user  staff  1579890 Dec  2 23:39 nvngx.dll
+-rw-r--r--@ 1 user  staff    73478 Dec  2 23:39 winemetal.dll

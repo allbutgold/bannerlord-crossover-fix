@@ -1,0 +1,112 @@
+C:\Program Files (x86)\Steam\gameoverlayrenderer64.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\amd_ags_x64.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\d3dcompiler_47.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\dbghelp.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\EOSSDK-Win64-Shipping.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\GfeSDK.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\grCore.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\grGranite.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\grGraniteDX11.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\grGraniteQuartzFast.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\mono-2.0-sgen.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\msdia140.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Newtonsoft.Json.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\PhysX_64.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\PhysXCommon_64.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\PhysXCooking_64.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\PhysXFoundation_64.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\StbSharp.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\steam_api64.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Steamworks.NET.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.DotNet.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.GauntletUI.Data.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.GauntletUI.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.GauntletUI.PrefabSystem.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.InputSystem.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.Library.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.ModuleManager.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.Launcher.exe
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.Launcher.Library.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.Launcher.Steam.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.Native.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.Starter.Library.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.TwoDimension.dll
+C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\TaleWorlds.TwoDimension.Standalone.dll
+C:\Program Files (x86)\Steam\steamclient64.dll
+C:\Program Files (x86)\Steam\tier0_s64.dll
+C:\Program Files (x86)\Steam\vstdlib_s64.dll
+C:\windows\Microsoft.NET\Framework64\v2.0.50727\fusion.dll
+C:\windows\system32\advapi32.dll
+C:\windows\system32\bcrypt.dll
+C:\windows\system32\CFGMGR32.dll
+C:\windows\system32\combase.dll
+C:\windows\system32\coml2.dll
+C:\windows\system32\concrt140.dll
+C:\windows\system32\CRYPT32.dll
+C:\windows\system32\d3d11.dll
+C:\windows\system32\dnsapi.dll
+C:\windows\system32\Dwmapi.dll
+C:\windows\system32\dxgi.dll
+C:\windows\system32\gdi32.dll
+C:\windows\system32\HID.DLL
+C:\windows\system32\imagehlp.dll
+C:\windows\system32\imm32.dll
+C:\windows\system32\IPHLPAPI.DLL
+C:\windows\system32\jsproxy.dll
+C:\windows\system32\kernel32.dll
+C:\windows\system32\kernelbase.dll
+C:\windows\system32\mmdevapi.dll
+C:\windows\system32\msacm32.dll
+C:\windows\system32\mscoree.dll
+C:\windows\system32\MSV1_0.dll
+C:\windows\system32\MSVCP140.dll
+C:\windows\system32\msvcrt.dll
+C:\windows\system32\MSWSOCK.dll
+C:\windows\system32\netapi32.dll
+C:\windows\system32\netutils.dll
+C:\windows\system32\nsi.dll
+C:\windows\system32\ntdll.dll
+C:\windows\system32\ole32.dll
+C:\windows\system32\OLEAUT32.dll
+C:\windows\system32\PSAPI.DLL
+C:\windows\system32\rpcrt4.dll
+C:\windows\system32\rsaenh.dll
+C:\windows\system32\sechost.dll
+C:\windows\system32\Secur32.dll
+C:\windows\system32\setupapi.dll
+C:\windows\system32\shcore.dll
+C:\windows\system32\shell32.dll
+C:\windows\system32\shlwapi.dll
+C:\windows\system32\ucrtbase.dll
+C:\windows\system32\user32.dll
+C:\windows\system32\uxtheme.dll
+C:\windows\system32\VCRUNTIME140.dll
+C:\windows\system32\VCRUNTIME140_1.dll
+C:\windows\system32\VERSION.dll
+C:\windows\system32\win32u.dll
+C:\windows\system32\winecoreaudio.drv
+c:\windows\system32\winemac.drv
+C:\windows\system32\WINHTTP.dll
+C:\windows\system32\WINMM.dll
+C:\windows\system32\WINTRUST.dll
+C:\windows\system32\WS2_32.dll
+C:\windows\system32\WSOCK32.dll
+C:\windows\system32\xinput1_4.dll
+C:\windows\system32\XINPUT9_1_0.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\bin\libmono-2.0-x86_64.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\4.5\Facades\netstandard.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\4.5\mscorlib.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Configuration\4.0.0.0__b03f5f7f11d50a3a\System.Configuration.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Core\4.0.0.0__b77a5c561934e089\System.Core.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Data\4.0.0.0__b77a5c561934e089\System.Data.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Drawing\4.0.0.0__b03f5f7f11d50a3a\System.Drawing.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Net.Http\4.0.0.0__b03f5f7f11d50a3a\System.Net.Http.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Numerics.Vectors\4.0.0.0__b03f5f7f11d50a3a\System.Numerics.Vectors.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Numerics\4.0.0.0__b77a5c561934e089\System.Numerics.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Runtime.Serialization\4.0.0.0__b77a5c561934e089\System.Runtime.Serialization.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System.Xml\4.0.0.0__b77a5c561934e089\System.Xml.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\System\4.0.0.0__b77a5c561934e089\System.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\WineMono.I18N.West\4.0.0.0__0738eb9f132ed756\WineMono.I18N.West.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\WineMono.I18N\4.0.0.0__0738eb9f132ed756\WineMono.I18N.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\mono\gac\WineMono.Security\4.0.0.0__0738eb9f132ed756\WineMono.Security.dll
+Y:\Applications\CrossOver.app\Contents\SharedSupport\CrossOver\share\wine\mono\wine-mono-9.4.0\lib\x86_64\libmono-btls-shared.dll

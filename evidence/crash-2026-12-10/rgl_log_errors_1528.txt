@@ -1,0 +1,4 @@
+Starting new log file...
+[12:02:31.541] 10 Dec 2026 Thursday 12:02 LOCAL TIME ZONE
+[12:02:31.542] Computer: MACHINE User: crossover
+[12:02:31.542] Build Version: 125802

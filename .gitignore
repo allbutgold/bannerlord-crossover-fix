@@ -1,0 +1,11 @@
+# Local only: backups of your configs, logs, recordings and anything that can hold personal data
+backups/
+logs/
+*.sav
+*.dmp
+*.mdmp
+*.mov
+*.mp4
+*.cxlog
+.DS_Store
+.claude/

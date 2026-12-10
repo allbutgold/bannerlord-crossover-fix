@@ -1,0 +1,1612 @@
+
+
+***** Thu Dec 10 15:24:15 2026
+Starting: '/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/cxstart' '--bottle' 'Manor Lords' '--no-gui' '--workdir' 'C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client' '--' 'C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe' '/singleplayer' '_MODULES_*Native*SandBoxCore*Sandbox*StoryMode*CustomBattle*_MODULES_'
+
+12613: Grabbing the '/var/folders/XX/XXXXXXXX/T//.wine-501/bottle-0-0.lock' lock
+12613: Got the '/var/folders/XX/XXXXXXXX/T//.wine-501/bottle-0-0.lock' lock
+CXConfig->read(/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/etc/CrossOver.conf)
+CXConfig->read(/Users/USER/Library/Application Support/CrossOver/CrossOver.conf)
+Product version=25.1.1.38624
+CXConfig->read(/Users/USER/Library/Application Support/CrossOver/Bottles/Manor Lords/cxbottle.conf)
+Mode = 'private'
+Bottle environment variables:
+ CX_BOTTLE_CREATOR_APPID -> com.codeweavers.c4.20665
+ WINED3DMETAL -> 1
+ CX_GRAPHICS_BACKEND -> dxmt
+ WINEESYNC -> 0
+ WINEMSYNC -> 1
+Environment:
+  CX_ROOT = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver"
+  CX_BOTTLE = "Manor Lords"
+  WINEPREFIX = "/Users/USER/Library/Application Support/CrossOver/Bottles/Manor Lords"
+  CX_WINDOWS_VERSION = <undefined>
+  PATH = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/opt/homebrew/bin"
+  LD_LIBRARY_PATH = <undefined>
+  WINEDLLPATH = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows:/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine/i386-windows:/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine"
+  WINEDLLOVERRIDES = <undefined>
+  LD_PRELOAD = <undefined>
+  LD_ASSUME_KERNEL = <undefined>
+  WINELOADER = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/wineloader"
+  WINESERVER = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/wineserver"
+  WINEDEBUG = "+loaddll,+seh"
+  WINEWRAPPER = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/winewrapper.exe"
+  CX_LOG = "/Users/USER/Applications/bannerlord-crossover-fix/evidence/test-2026-12-10/dxmt-launch.log.cx"
+  CX_DEBUGMSG = <undefined>
+  DISPLAY = <undefined>
+  VKD3D_DEBUG = <undefined>
+  VKD3D_SHADER_DEBUG = <undefined>
+12613: Releasing the '/var/folders/XX/XXXXXXXX/T//.wine-501/bottle-0-0.lock' lock
+Command:
+/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/wineloader /Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/winewrapper.exe --workdir C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client --start -- C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe /singleplayer _MODULES_*Native*SandBoxCore*Sandbox*StoryMode*CustomBattle*_MODULES_
+
+** Thu Dec 10 15:24:15 2026
+Starting '/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/wineloader' '/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/winewrapper.exe' '--workdir' 'C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client' '--start' '--'
+'C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe' '/singleplayer' '_MODULES_*Native*SandBoxCore*Sandbox*StoryMode*CustomBattle*_MODULES_'
+
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\winewrapper.exe" at 0000000140000000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\kernelbase.dll" at 00006FFFFFC10000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\kernel32.dll" at 00006FFFFFEC0000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\msvcrt.dll" at 00006FFFFFB00000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\ucrtbase.dll" at 00006FFFFF9F0000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\sechost.dll" at 00006FFFFFAD0000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\advapi32.dll" at 00006FFFFFBB0000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\bcrypt.dll" at 00006FFFFE830000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\win32u.dll" at 00006FFFFF500000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\gdi32.dll" at 00006FFFFF550000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\user32.dll" at 00006FFFFF5F0000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\crypt32.dll" at 00006FFFFE860000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\shcore.dll" at 00006FFFFE950000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\shlwapi.dll" at 00006FFFFE980000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\shell32.dll" at 00006FFFFE9E0000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\winelib.dll" at 00006FFFFE810000: builtin
+08b8:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\lib\\wine\\x86_64-windows\\imm32.dll" at 00006FFFFF4D0000: builtin
+08b8:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\rsaenh.dll" at 00006FFFE92E0000: builtin
+08b8:trace:loaddll:free_modref Unloaded module L"C:\\windows\\system32\\rsaenh.dll" : builtin
+08b8:fixme:exec:SHELL_execute flags ignored: 0x00000100
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\Bannerlord.exe" at 0000000140000000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\kernelbase.dll" at 00006FFFFFC10000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\kernel32.dll" at 00006FFFFFEC0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\msvcrt.dll" at 00006FFFFFB00000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ucrtbase.dll" at 00006FFFFF9F0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\sechost.dll" at 00006FFFFFAD0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\advapi32.dll" at 00006FFFFFBB0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\dbghelp.dll" at 00006FFFECAF0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\win32u.dll" at 00006FFFFF500000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\user32.dll" at 00006FFFFF5F0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\gdi32.dll" at 00006FFFFF550000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\rpcrt4.dll" at 00006FFFFF910000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\combase.dll" at 00006FFFFE670000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\coml2.dll" at 00006FFFFE640000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ole32.dll" at 00006FFFFE6D0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\shcore.dll" at 00006FFFFE950000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\shlwapi.dll" at 00006FFFFE980000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\shell32.dll" at 00006FFFFE9E0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\mscoree.dll" at 00006FFFE8580000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\imm32.dll" at 00006FFFFF4D0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\bcrypt.dll" at 00006FFFFE830000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WS2_32.dll" at 00006FFFFF9B0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\msacm32.dll" at 00006FFFFCC90000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WINMM.dll" at 00006FFFFCCD0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\OLEAUT32.dll" at 00006FFFFE4F0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\VERSION.dll" at 00006FFFFE4B0000: builtin
+08c0:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\bin\\libmono-2.0-x86_64.dll" at 00006FFFE8150000: native
+08c0:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_PERFORMANCE_INFORMATION
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\Microsoft.NET\\Framework64\\v2.0.50727\\fusion.dll" at 00006FFFE8960000: builtin
+08c0:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\4.5\\mscorlib.dll" at 0000000002A50000: native
+08c0:trace:loaddll:build_module Loaded L"c:\\windows\\system32\\winemac.drv" at 00006FFFFE7F0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\uxtheme.dll" at 00006FFFFE7A0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Starter.Library.dll" at 0000000180000000: native
+08c0:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\4.5\\Facades\\netstandard.dll" at 0000000010000000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.DotNet.dll" at 0000000100300000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Library.dll" at 0000000100320000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\winemetal.dll" at 00006FFFE70D0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\dxgi.dll" at 00006FFFE70F0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\d3d11.dll" at 00006FFFE6D40000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\D3DCOMPILER_47.dll" at 00006FFFE68D0000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\XINPUT9_1_0.dll" at 00006FFFE68B0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\VCRUNTIME140.dll" at 00006FFFE66C0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\PhysX_64.dll" at 00006FFFE66E0000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\PhysXCommon_64.dll" at 00006FFFE6560000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\PhysXCooking_64.dll" at 00006FFFE6510000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\PhysXFoundation_64.dll" at 00006FFFE64E0000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\steam_api64.dll" at 00006FFFE6480000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\dnsapi.dll" at 00006FFFFF3F0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\nsi.dll" at 00006FFFFF3D0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\IPHLPAPI.DLL" at 00006FFFFF420000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\CRYPT32.dll" at 00006FFFFE860000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WINTRUST.dll" at 00006FFFECAB0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\Secur32.dll" at 00006FFFFAAA0000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\jsproxy.dll" at 00006FFFECA20000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WINHTTP.dll" at 00006FFFECA50000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\MSVCP140.dll" at 00006FFFE5170000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\VCRUNTIME140_1.dll" at 00006FFFE5150000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\EOSSDK-Win64-Shipping.dll" at 00006FFFE5250000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\mono-2.0-sgen.dll" at 00006FFFE4B20000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\grCore.dll" at 00006FFFE4A80000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\grGranite.dll" at 00006FFFE4A00000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\amd_ags_x64.dll" at 00006FFFE4950000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\grGraniteDX11.dll" at 00006FFFE4980000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\GfeSDK.dll" at 00006FFFE4530000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\SETUPAPI.dll" at 00006FFFFF880000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\HID.DLL" at 00006FFFFBA80000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Native.dll" at 00006FFFE7260000: native
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\Kerberos.dll" at 00006FFFE4510000: builtin
+08c0:err:kerberos:kerberos_LsaApInitializePackage no Kerberos support, expect problems
+08c0:trace:loaddll:free_modref Unloaded module L"C:\\windows\\system32\\Kerberos.dll" : builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\netutils.dll" at 00006FFFFA820000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\netapi32.dll" at 00006FFFFA840000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\MSV1_0.dll" at 00006FFFFA880000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\concrt140.dll" at 00006FFFE44F0000: builtin
+08c0:warn:seh:OutputDebugStringW L"Shutdown handler: initialize.\n"
+08c0:warn:seh:dispatch_exception L"Shutdown handler: initialize.\n"
+08c0:trace:seh:dispatch_exception code=4001000a (DBG_PRINTEXCEPTION_WIDE_C) flags=0 addr=00006FFFFFC1CF77
+08c0:trace:seh:dispatch_exception  info[0]=000000000000001F
+08c0:trace:seh:dispatch_exception  info[1]=00006FFFE617B958
+08c0:trace:seh:dispatch_exception  info[2]=000000000000001F
+08c0:trace:seh:dispatch_exception  info[3]=0000000003D15F00
+08c0:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000000041c750 rbp=0000000000000000 eflags=00000206
+08c0:trace:seh:dispatch_exception rax=000000000041c7a8 rbx=000000007ffc0000 rcx=000000000041c770 rdx=0000000000000000
+08c0:trace:seh:dispatch_exception rsi=0000000003d15f00 rdi=0000000000000001  r8=0000000003d15f00  r9=000000000041c888
+08c0:trace:seh:dispatch_exception r10=0000000003d15f00 r11=0000000000000000 r12=0000000003c5dcd0 r13=00006ffffffae540
+08c0:trace:seh:dispatch_exception r14=00006fffe5250000 r15=00006fffe848fea1 mxcsr=00001fa1
+08c0:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=4001000a flags=0
+08c0:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+08c0:trace:seh:call_seh_handlers calling TEB handler 00006FFFFFC81740 (rec=000000000041C770 frame=000000000041C890 context=000000000041C270 dispatch=000000000041BB40) sp=41c9e0
+08c0:trace:seh:RtlUnwindEx code=4001000a flags=2 end_frame=000000000041C890 target_ip=00006FFFFFC1EB6A
+08c0:trace:seh:RtlUnwindEx  info[0]=000000000000001f
+08c0:trace:seh:RtlUnwindEx  info[1]=00006fffe617b958
+08c0:trace:seh:RtlUnwindEx  info[2]=000000000000001f
+08c0:trace:seh:RtlUnwindEx  info[3]=0000000003d15f00
+08c0:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000000041ae50 rbp=000000000041c890 eflags=00000206
+08c0:trace:seh:RtlUnwindEx rax=000000007ffc0000 rbx=000000000041c770 rcx=000000000041b510 rdx=00006fffffc1eb6a
+08c0:trace:seh:RtlUnwindEx rsi=000000000041c770 rdi=000000000041b510  r8=000000000041c770  r9=00006fffffc92910
+08c0:trace:seh:RtlUnwindEx r10=00000001000ffd00 r11=0000000000000001 r12=000000000041c890 r13=000000000041afb0
+08c0:trace:seh:RtlUnwindEx r14=000000007ffc0000 r15=00006ffffffae8c0 mxcsr=00001fa1
+08c0:trace:seh:RtlRestoreContext returning to 00006FFFFFC1EB6A stack 000000000041C820
+08c0:warn:seh:OutputDebugStringA "Shutdown handler: initialize.\n"
+08c0:warn:seh:dispatch_exception "Shutdown handler: initialize.\n"
+08c0:trace:seh:dispatch_exception code=40010006 (DBG_PRINTEXCEPTION_C) flags=0 addr=00006FFFFFC1CF77
+08c0:trace:seh:dispatch_exception  info[0]=000000000000001F
+08c0:trace:seh:dispatch_exception  info[1]=0000000003D15F00
+08c0:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000000041c5b0 rbp=0000000000000000 eflags=00000202
+08c0:trace:seh:dispatch_exception rax=000000000041c5f8 rbx=000000007ffc0000 rcx=000000000041c5d0 rdx=0000000000000000
+08c0:trace:seh:dispatch_exception rsi=00006fffffc81740 rdi=00006fffffc81740  r8=0000000003d15f00  r9=000000000041c6b8
+08c0:trace:seh:dispatch_exception r10=00000001000ffd00 r11=0000000000000001 r12=0000000003c5dcd0 r13=00006ffffffae540
+08c0:trace:seh:dispatch_exception r14=00006fffe5250000 r15=00006fffe848fea1 mxcsr=00001fa1
+08c0:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=40010006 flags=0
+08c0:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+08c0:trace:seh:call_seh_handlers calling TEB handler 00006FFFFFC81740 (rec=000000000041C5D0 frame=000000000041C6C0 context=000000000041C0D0 dispatch=000000000041B9A0) sp=41c820
+08c0:trace:seh:RtlUnwindEx code=40010006 flags=2 end_frame=000000000041C6C0 target_ip=00006FFFFFC1EB6A
+08c0:trace:seh:RtlUnwindEx  info[0]=000000000000001f
+08c0:trace:seh:RtlUnwindEx  info[1]=0000000003d15f00
+08c0:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000000041acb0 rbp=000000000041c6c0 eflags=00000202
+08c0:trace:seh:RtlUnwindEx rax=000000007ffc0000 rbx=000000000041c5d0 rcx=000000000041b370 rdx=00006fffffc1eb6a
+08c0:trace:seh:RtlUnwindEx rsi=000000000041c5d0 rdi=000000000041b370  r8=000000000041c5d0  r9=00006fffffc92910
+08c0:trace:seh:RtlUnwindEx r10=00000001000ffd00 r11=0000000000000001 r12=000000000041c6c0 r13=000000000041ae10
+08c0:trace:seh:RtlUnwindEx r14=000000007ffc0000 r15=00006ffffffae8c0 mxcsr=00001fa1
+08c0:trace:seh:RtlRestoreContext returning to 00006FFFFFC1EB6A stack 000000000041C680
+08c0:fixme:thread:get_thread_times not implemented on this platform
+08c0:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 0000000003D73790, 8192, 000000000041DDDC, 0)
+08c0:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 0000000003D73790, 8192, 000000000041DDDC, 0)
+08d4:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\Watchdog\\Watchdog.exe" at 0000000140000000: native
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\kernelbase.dll" at 00006FFFFFC10000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\kernel32.dll" at 00006FFFFFEC0000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\msvcrt.dll" at 00006FFFFFB00000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ucrtbase.dll" at 00006FFFFF9F0000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\sechost.dll" at 00006FFFFFAD0000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ADVAPI32.dll" at 00006FFFFFBB0000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\win32u.dll" at 00006FFFFF500000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\user32.dll" at 00006FFFFF5F0000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\gdi32.dll" at 00006FFFFF550000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\rpcrt4.dll" at 00006FFFFF910000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\combase.dll" at 00006FFFFE670000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\coml2.dll" at 00006FFFFE640000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ole32.dll" at 00006FFFFE6D0000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\OLEAUT32.dll" at 00006FFFFE4F0000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\shcore.dll" at 00006FFFFE950000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\shlwapi.dll" at 00006FFFFE980000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\SHELL32.dll" at 00006FFFFE9E0000: builtin
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\imm32.dll" at 00006FFFFF4D0000: builtin
+08d4:fixme:heap:GetNumaHighestNodeNumber semi-stub: 000000000019F18C
+08d4:fixme:seh:WerRegisterRuntimeExceptionModule (L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\Watchdog\\mscordaccore.dll", 0000000140000000) stub
+08d4:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_PERFORMANCE_INFORMATION
+08d4:fixme:thread:set_native_thread_name setting other thread name not supported
+08d4:fixme:ntdll:EtwEventSetInformation (deadbeef, 2, 0000000180161258, 34) stub
+08d4:fixme:ntdll:EtwEventSetInformation (deadbeef, 2, 0000000180158B10, 17) stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:RtlGetCurrentProcessorNumberEx (000000000019D740) :semi-stub
+08d4:fixme:ntdll:EtwEventSetInformation (deadbeef, 2, 000000018015DF00, 38) stub
+08d4:fixme:ntdll:NtQuerySystemInformation (0x000000ce,0x19d7b0,0x00000008,0x0) stub
+08d4:fixme:nls:get_dummy_preferred_ui_language (0x8 0x409 000000000019D5E0 0000000000000000 000000000019D5D8) returning a dummy value (current locale)
+08d4:fixme:nls:get_dummy_preferred_ui_language (0x8 0x409 000000000019D5E0 000000000019D530 000000000019D5D8) returning a dummy value (current locale)
+08d4:fixme:ntdll:EtwEventSetInformation (deadbeef, 2, 0000000000DF4EF0, 46) stub
+08d4:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\BCrypt.dll" at 00006FFFFE830000: builtin
+08c0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\msdia140.dll" at 00006FFFE4360000: native
+08c0:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 0000000003D86210, 2048, 000000000041EE3C, 0)
+08f0:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+08f0:trace:seh:dispatch_exception  info[0]=0000000000001000
+08f0:trace:seh:dispatch_exception  info[1]=000004E093810000
+08f0:trace:seh:dispatch_exception  info[2]=00000000000008F0
+08f0:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000000dabfdc0 rbp=0000000000000000 eflags=00000206
+08f0:trace:seh:dispatch_exception rax=000000000dabfe10 rbx=000004e093490000 rcx=000000000dabfde0 rdx=0000000000000000
+08f0:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=00000000000008f0  r9=000000000dabfec0
+08f0:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+08f0:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+08f0:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+08f0:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+08f0:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000000DABFCB0, frame=dabfe90 context=000000000DABF7C0, dispatch=000000000DABF0B0)
+08f0:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000000DABFE90 target_ip=00006FFFE796FC5D
+08f0:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+08f0:trace:seh:RtlUnwindEx  info[1]=000004e093810000
+08f0:trace:seh:RtlUnwindEx  info[2]=00000000000008f0
+08f0:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000000dabe8a0 rbp=0000000000000000 eflags=00000206
+08f0:trace:seh:RtlUnwindEx rax=000000007ff80000 rbx=000000000dabfcb0 rcx=000000000dabf1e0 rdx=00006fffe796fc5d
+08f0:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000000dabf1e0  r8=000000000dabfcb0  r9=0000000000000000
+08f0:trace:seh:RtlUnwindEx r10=000000010056fc40 r11=0000000000000001 r12=000000000dabfe90 r13=000000000dabea00
+08f0:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000000dabfe90 mxcsr=00001f80
+08f0:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000000DABFE90
+08f4:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+08f4:trace:seh:dispatch_exception  info[0]=0000000000001000
+08f4:trace:seh:dispatch_exception  info[1]=000004E093C10000
+08f4:trace:seh:dispatch_exception  info[2]=00000000000008F4
+08f4:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000000debfdc0 rbp=0000000000000000 eflags=00000206
+08f4:trace:seh:dispatch_exception rax=000000000debfe10 rbx=000004e093490500 rcx=000000000debfde0 rdx=0000000000000000
+08f4:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=00000000000008f4  r9=000000000debfec0
+08f4:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+08f4:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+08f4:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+08f4:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+08f4:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000000DEBFCB0, frame=debfe90 context=000000000DEBF7C0, dispatch=000000000DEBF0B0)
+08f4:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000000DEBFE90 target_ip=00006FFFE796FC5D
+08f4:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+08f4:trace:seh:RtlUnwindEx  info[1]=000004e093c10000
+08f4:trace:seh:RtlUnwindEx  info[2]=00000000000008f4
+08f4:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000000debe8a0 rbp=0000000000000000 eflags=00000206
+08f4:trace:seh:RtlUnwindEx rax=000000007ff70000 rbx=000000000debfcb0 rcx=000000000debf1e0 rdx=00006fffe796fc5d
+08f4:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000000debf1e0  r8=000000000debfcb0  r9=0000000000000000
+08f4:trace:seh:RtlUnwindEx r10=000000010066fc40 r11=0000000000000001 r12=000000000debfe90 r13=000000000debea00
+08f4:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000000debfe90 mxcsr=00001f80
+08f4:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000000DEBFE90
+08f8:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+08f8:trace:seh:dispatch_exception  info[0]=0000000000001000
+08f8:trace:seh:dispatch_exception  info[1]=000004E094010000
+08f8:trace:seh:dispatch_exception  info[2]=00000000000008F8
+08f8:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000000eabfdc0 rbp=0000000000000000 eflags=00000206
+08f8:trace:seh:dispatch_exception rax=000000000eabfe10 rbx=000004e093490a00 rcx=000000000eabfde0 rdx=0000000000000000
+08f8:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=00000000000008f8  r9=000000000eabfec0
+08f8:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+08f8:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+08f8:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+08f8:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+08f8:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000000EABFCB0, frame=eabfe90 context=000000000EABF7C0, dispatch=000000000EABF0B0)
+08f8:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000000EABFE90 target_ip=00006FFFE796FC5D
+08f8:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+08f8:trace:seh:RtlUnwindEx  info[1]=000004e094010000
+08f8:trace:seh:RtlUnwindEx  info[2]=00000000000008f8
+08f8:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000000eabe8a0 rbp=0000000000000000 eflags=00000206
+08f8:trace:seh:RtlUnwindEx rax=000000007ff60000 rbx=000000000eabfcb0 rcx=000000000eabf1e0 rdx=00006fffe796fc5d
+08f8:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000000eabf1e0  r8=000000000eabfcb0  r9=0000000000000000
+08f8:trace:seh:RtlUnwindEx r10=000000010076fc40 r11=0000000000000001 r12=000000000eabfe90 r13=000000000eabea00
+08f8:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000000eabfe90 mxcsr=00001f80
+08f8:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000000EABFE90
+08fc:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+08fc:trace:seh:dispatch_exception  info[0]=0000000000001000
+08fc:trace:seh:dispatch_exception  info[1]=000004E094410000
+08fc:trace:seh:dispatch_exception  info[2]=00000000000008FC
+08fc:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000000f2bfdc0 rbp=0000000000000000 eflags=00000206
+08fc:trace:seh:dispatch_exception rax=000000000f2bfe10 rbx=000004e093490f00 rcx=000000000f2bfde0 rdx=0000000000000000
+08fc:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=00000000000008fc  r9=000000000f2bfec0
+08fc:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+08fc:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+08fc:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+08fc:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+08fc:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000000F2BFCB0, frame=f2bfe90 context=000000000F2BF7C0, dispatch=000000000F2BF0B0)
+08fc:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000000F2BFE90 target_ip=00006FFFE796FC5D
+08fc:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+08fc:trace:seh:RtlUnwindEx  info[1]=000004e094410000
+08fc:trace:seh:RtlUnwindEx  info[2]=00000000000008fc
+08fc:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000000f2be8a0 rbp=0000000000000000 eflags=00000206
+08fc:trace:seh:RtlUnwindEx rax=000000007ff50000 rbx=000000000f2bfcb0 rcx=000000000f2bf1e0 rdx=00006fffe796fc5d
+08fc:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000000f2bf1e0  r8=000000000f2bfcb0  r9=0000000000000000
+08fc:trace:seh:RtlUnwindEx r10=000000010086fc40 r11=0000000000000001 r12=000000000f2bfe90 r13=000000000f2bea00
+08fc:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000000f2bfe90 mxcsr=00001f80
+08fc:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000000F2BFE90
+0900:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0900:trace:seh:dispatch_exception  info[0]=0000000000001000
+0900:trace:seh:dispatch_exception  info[1]=000004E094810000
+0900:trace:seh:dispatch_exception  info[2]=0000000000000900
+0900:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000000fabfdc0 rbp=0000000000000000 eflags=00000206
+0900:trace:seh:dispatch_exception rax=000000000fabfe10 rbx=000004e093491400 rcx=000000000fabfde0 rdx=0000000000000000
+0900:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000900  r9=000000000fabfec0
+0900:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0900:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0900:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0900:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0900:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000000FABFCB0, frame=fabfe90 context=000000000FABF7C0, dispatch=000000000FABF0B0)
+0900:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000000FABFE90 target_ip=00006FFFE796FC5D
+0900:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0900:trace:seh:RtlUnwindEx  info[1]=000004e094810000
+0900:trace:seh:RtlUnwindEx  info[2]=0000000000000900
+0900:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000000fabe8a0 rbp=0000000000000000 eflags=00000206
+0900:trace:seh:RtlUnwindEx rax=000000007ff40000 rbx=000000000fabfcb0 rcx=000000000fabf1e0 rdx=00006fffe796fc5d
+0900:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000000fabf1e0  r8=000000000fabfcb0  r9=0000000000000000
+0900:trace:seh:RtlUnwindEx r10=000000010096fc40 r11=0000000000000001 r12=000000000fabfe90 r13=000000000fabea00
+0900:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000000fabfe90 mxcsr=00001f80
+0900:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000000FABFE90
+0904:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0904:trace:seh:dispatch_exception  info[0]=0000000000001000
+0904:trace:seh:dispatch_exception  info[1]=000004E094C10000
+0904:trace:seh:dispatch_exception  info[2]=0000000000000904
+0904:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001041fdc0 rbp=0000000000000000 eflags=00000206
+0904:trace:seh:dispatch_exception rax=000000001041fe10 rbx=000004e093491900 rcx=000000001041fde0 rdx=0000000000000000
+0904:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000904  r9=000000001041fec0
+0904:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0904:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0904:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0904:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0904:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001041FCB0, frame=1041fe90 context=000000001041F7C0, dispatch=000000001041F0B0)
+0904:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001041FE90 target_ip=00006FFFE796FC5D
+0904:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0904:trace:seh:RtlUnwindEx  info[1]=000004e094c10000
+0904:trace:seh:RtlUnwindEx  info[2]=0000000000000904
+0904:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001041e8a0 rbp=0000000000000000 eflags=00000206
+0904:trace:seh:RtlUnwindEx rax=000000007ff30000 rbx=000000001041fcb0 rcx=000000001041f1e0 rdx=00006fffe796fc5d
+0904:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001041f1e0  r8=000000001041fcb0  r9=0000000000000000
+0904:trace:seh:RtlUnwindEx r10=0000000100a6fc40 r11=0000000000000001 r12=000000001041fe90 r13=000000001041ea00
+0904:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001041fe90 mxcsr=00001f80
+0904:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001041FE90
+0908:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0908:trace:seh:dispatch_exception  info[0]=0000000000001000
+0908:trace:seh:dispatch_exception  info[1]=000004E095010000
+0908:trace:seh:dispatch_exception  info[2]=0000000000000908
+0908:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=0000000010c1fdc0 rbp=0000000000000000 eflags=00000206
+0908:trace:seh:dispatch_exception rax=0000000010c1fe10 rbx=000004e093491e00 rcx=0000000010c1fde0 rdx=0000000000000000
+0908:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000908  r9=0000000010c1fec0
+0908:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0908:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0908:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0908:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0908:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=0000000010C1FCB0, frame=10c1fe90 context=0000000010C1F7C0, dispatch=0000000010C1F0B0)
+0908:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=0000000010C1FE90 target_ip=00006FFFE796FC5D
+0908:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0908:trace:seh:RtlUnwindEx  info[1]=000004e095010000
+0908:trace:seh:RtlUnwindEx  info[2]=0000000000000908
+0908:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=0000000010c1e8a0 rbp=0000000000000000 eflags=00000206
+0908:trace:seh:RtlUnwindEx rax=000000007ff20000 rbx=0000000010c1fcb0 rcx=0000000010c1f1e0 rdx=00006fffe796fc5d
+0908:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=0000000010c1f1e0  r8=0000000010c1fcb0  r9=0000000000000000
+0908:trace:seh:RtlUnwindEx r10=0000000100b6fc40 r11=0000000000000001 r12=0000000010c1fe90 r13=0000000010c1ea00
+0908:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=0000000010c1fe90 mxcsr=00001f80
+0908:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 0000000010C1FE90
+090c:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+090c:trace:seh:dispatch_exception  info[0]=0000000000001000
+090c:trace:seh:dispatch_exception  info[1]=000004E095410000
+090c:trace:seh:dispatch_exception  info[2]=000000000000090C
+090c:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001141fdc0 rbp=0000000000000000 eflags=00000206
+090c:trace:seh:dispatch_exception rax=000000001141fe10 rbx=000004e093492300 rcx=000000001141fde0 rdx=0000000000000000
+090c:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=000000000000090c  r9=000000001141fec0
+090c:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+090c:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+090c:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+090c:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+090c:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001141FCB0, frame=1141fe90 context=000000001141F7C0, dispatch=000000001141F0B0)
+090c:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001141FE90 target_ip=00006FFFE796FC5D
+090c:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+090c:trace:seh:RtlUnwindEx  info[1]=000004e095410000
+090c:trace:seh:RtlUnwindEx  info[2]=000000000000090c
+090c:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001141e8a0 rbp=0000000000000000 eflags=00000206
+090c:trace:seh:RtlUnwindEx rax=000000007ff10000 rbx=000000001141fcb0 rcx=000000001141f1e0 rdx=00006fffe796fc5d
+090c:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001141f1e0  r8=000000001141fcb0  r9=0000000000000000
+090c:trace:seh:RtlUnwindEx r10=0000000100c6fc40 r11=0000000000000001 r12=000000001141fe90 r13=000000001141ea00
+090c:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001141fe90 mxcsr=00001f80
+090c:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001141FE90
+0910:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0910:trace:seh:dispatch_exception  info[0]=0000000000001000
+0910:trace:seh:dispatch_exception  info[1]=000004E095810000
+0910:trace:seh:dispatch_exception  info[2]=0000000000000910
+0910:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=0000000011c1fdc0 rbp=0000000000000000 eflags=00000206
+0910:trace:seh:dispatch_exception rax=0000000011c1fe10 rbx=000004e093492800 rcx=0000000011c1fde0 rdx=0000000000000000
+0910:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000910  r9=0000000011c1fec0
+0910:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0910:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0910:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0910:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0910:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=0000000011C1FCB0, frame=11c1fe90 context=0000000011C1F7C0, dispatch=0000000011C1F0B0)
+0910:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=0000000011C1FE90 target_ip=00006FFFE796FC5D
+0910:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0910:trace:seh:RtlUnwindEx  info[1]=000004e095810000
+0910:trace:seh:RtlUnwindEx  info[2]=0000000000000910
+0910:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=0000000011c1e8a0 rbp=0000000000000000 eflags=00000206
+0910:trace:seh:RtlUnwindEx rax=000000007ff00000 rbx=0000000011c1fcb0 rcx=0000000011c1f1e0 rdx=00006fffe796fc5d
+0910:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=0000000011c1f1e0  r8=0000000011c1fcb0  r9=0000000000000000
+0910:trace:seh:RtlUnwindEx r10=0000000100d6fc40 r11=0000000000000001 r12=0000000011c1fe90 r13=0000000011c1ea00
+0910:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=0000000011c1fe90 mxcsr=00001f80
+0910:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 0000000011C1FE90
+0914:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0914:trace:seh:dispatch_exception  info[0]=0000000000001000
+0914:trace:seh:dispatch_exception  info[1]=000004E095C10000
+0914:trace:seh:dispatch_exception  info[2]=0000000000000914
+0914:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001241fdc0 rbp=0000000000000000 eflags=00000206
+0914:trace:seh:dispatch_exception rax=000000001241fe10 rbx=000004e093492d00 rcx=000000001241fde0 rdx=0000000000000000
+0914:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000914  r9=000000001241fec0
+0914:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0914:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0914:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0914:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0914:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001241FCB0, frame=1241fe90 context=000000001241F7C0, dispatch=000000001241F0B0)
+0914:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001241FE90 target_ip=00006FFFE796FC5D
+0914:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0914:trace:seh:RtlUnwindEx  info[1]=000004e095c10000
+0914:trace:seh:RtlUnwindEx  info[2]=0000000000000914
+0914:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001241e8a0 rbp=0000000000000000 eflags=00000206
+0914:trace:seh:RtlUnwindEx rax=000000007fef0000 rbx=000000001241fcb0 rcx=000000001241f1e0 rdx=00006fffe796fc5d
+0914:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001241f1e0  r8=000000001241fcb0  r9=0000000000000000
+0914:trace:seh:RtlUnwindEx r10=0000000100e6fc40 r11=0000000000000001 r12=000000001241fe90 r13=000000001241ea00
+0914:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001241fe90 mxcsr=00001f80
+0914:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001241FE90
+0918:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0918:trace:seh:dispatch_exception  info[0]=0000000000001000
+0918:trace:seh:dispatch_exception  info[1]=000004E096010000
+0918:trace:seh:dispatch_exception  info[2]=0000000000000918
+0918:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=0000000012c1fdc0 rbp=0000000000000000 eflags=00000206
+0918:trace:seh:dispatch_exception rax=0000000012c1fe10 rbx=000004e093493200 rcx=0000000012c1fde0 rdx=0000000000000000
+0918:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000918  r9=0000000012c1fec0
+0918:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0918:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0918:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0918:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0918:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=0000000012C1FCB0, frame=12c1fe90 context=0000000012C1F7C0, dispatch=0000000012C1F0B0)
+0918:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=0000000012C1FE90 target_ip=00006FFFE796FC5D
+0918:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0918:trace:seh:RtlUnwindEx  info[1]=000004e096010000
+0918:trace:seh:RtlUnwindEx  info[2]=0000000000000918
+0918:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=0000000012c1e8a0 rbp=0000000000000000 eflags=00000206
+0918:trace:seh:RtlUnwindEx rax=000000007fee0000 rbx=0000000012c1fcb0 rcx=0000000012c1f1e0 rdx=00006fffe796fc5d
+0918:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=0000000012c1f1e0  r8=0000000012c1fcb0  r9=0000000000000000
+0918:trace:seh:RtlUnwindEx r10=0000000100f6fc40 r11=0000000000000001 r12=0000000012c1fe90 r13=0000000012c1ea00
+0918:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=0000000012c1fe90 mxcsr=00001f80
+0918:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 0000000012C1FE90
+091c:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+091c:trace:seh:dispatch_exception  info[0]=0000000000001000
+091c:trace:seh:dispatch_exception  info[1]=000004E096410000
+091c:trace:seh:dispatch_exception  info[2]=000000000000091C
+091c:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001341fdc0 rbp=0000000000000000 eflags=00000206
+091c:trace:seh:dispatch_exception rax=000000001341fe10 rbx=000004e093493700 rcx=000000001341fde0 rdx=0000000000000000
+091c:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=000000000000091c  r9=000000001341fec0
+091c:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+091c:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+091c:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+091c:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+091c:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001341FCB0, frame=1341fe90 context=000000001341F7C0, dispatch=000000001341F0B0)
+091c:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001341FE90 target_ip=00006FFFE796FC5D
+091c:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+091c:trace:seh:RtlUnwindEx  info[1]=000004e096410000
+091c:trace:seh:RtlUnwindEx  info[2]=000000000000091c
+091c:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001341e8a0 rbp=0000000000000000 eflags=00000206
+091c:trace:seh:RtlUnwindEx rax=000000007fed0000 rbx=000000001341fcb0 rcx=000000001341f1e0 rdx=00006fffe796fc5d
+091c:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001341f1e0  r8=000000001341fcb0  r9=0000000000000000
+091c:trace:seh:RtlUnwindEx r10=000000010106fc40 r11=0000000000000001 r12=000000001341fe90 r13=000000001341ea00
+091c:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001341fe90 mxcsr=00001f80
+091c:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001341FE90
+0920:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0920:trace:seh:dispatch_exception  info[0]=0000000000001000
+0920:trace:seh:dispatch_exception  info[1]=000004E096810000
+0920:trace:seh:dispatch_exception  info[2]=0000000000000920
+0920:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=0000000013c1fdc0 rbp=0000000000000000 eflags=00000206
+0920:trace:seh:dispatch_exception rax=0000000013c1fe10 rbx=000004e093493c00 rcx=0000000013c1fde0 rdx=0000000000000000
+0920:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000920  r9=0000000013c1fec0
+0920:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0920:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0920:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0920:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0920:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=0000000013C1FCB0, frame=13c1fe90 context=0000000013C1F7C0, dispatch=0000000013C1F0B0)
+0920:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=0000000013C1FE90 target_ip=00006FFFE796FC5D
+0920:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0920:trace:seh:RtlUnwindEx  info[1]=000004e096810000
+0920:trace:seh:RtlUnwindEx  info[2]=0000000000000920
+0920:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=0000000013c1e8a0 rbp=0000000000000000 eflags=00000206
+0920:trace:seh:RtlUnwindEx rax=000000007fec0000 rbx=0000000013c1fcb0 rcx=0000000013c1f1e0 rdx=00006fffe796fc5d
+0920:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=0000000013c1f1e0  r8=0000000013c1fcb0  r9=0000000000000000
+0920:trace:seh:RtlUnwindEx r10=000000010116fc40 r11=0000000000000001 r12=0000000013c1fe90 r13=0000000013c1ea00
+0920:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=0000000013c1fe90 mxcsr=00001f80
+0920:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 0000000013C1FE90
+0924:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0924:trace:seh:dispatch_exception  info[0]=0000000000001000
+0924:trace:seh:dispatch_exception  info[1]=000004E096C10000
+0924:trace:seh:dispatch_exception  info[2]=0000000000000924
+0924:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001441fdc0 rbp=0000000000000000 eflags=00000206
+0924:trace:seh:dispatch_exception rax=000000001441fe10 rbx=000004e093494100 rcx=000000001441fde0 rdx=0000000000000000
+0924:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000924  r9=000000001441fec0
+0924:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0924:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0924:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0924:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0924:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001441FCB0, frame=1441fe90 context=000000001441F7C0, dispatch=000000001441F0B0)
+0924:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001441FE90 target_ip=00006FFFE796FC5D
+0924:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0924:trace:seh:RtlUnwindEx  info[1]=000004e096c10000
+0924:trace:seh:RtlUnwindEx  info[2]=0000000000000924
+0924:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001441e8a0 rbp=0000000000000000 eflags=00000206
+0924:trace:seh:RtlUnwindEx rax=000000007feb0000 rbx=000000001441fcb0 rcx=000000001441f1e0 rdx=00006fffe796fc5d
+0924:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001441f1e0  r8=000000001441fcb0  r9=0000000000000000
+0924:trace:seh:RtlUnwindEx r10=000000010126fc40 r11=0000000000000001 r12=000000001441fe90 r13=000000001441ea00
+0924:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001441fe90 mxcsr=00001f80
+0924:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001441FE90
+0928:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0928:trace:seh:dispatch_exception  info[0]=0000000000001000
+0928:trace:seh:dispatch_exception  info[1]=000004E0A7810000
+0928:trace:seh:dispatch_exception  info[2]=0000000000000928
+0928:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=0000000014c1fdc0 rbp=0000000000000000 eflags=00000206
+0928:trace:seh:dispatch_exception rax=0000000014c1fe10 rbx=000004e093494600 rcx=0000000014c1fde0 rdx=0000000000000000
+0928:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000928  r9=0000000014c1fec0
+0928:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0928:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0928:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0928:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0928:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=0000000014C1FCB0, frame=14c1fe90 context=0000000014C1F7C0, dispatch=0000000014C1F0B0)
+0928:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=0000000014C1FE90 target_ip=00006FFFE796FC5D
+0928:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0928:trace:seh:RtlUnwindEx  info[1]=000004e0a7810000
+0928:trace:seh:RtlUnwindEx  info[2]=0000000000000928
+0928:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=0000000014c1e8a0 rbp=0000000000000000 eflags=00000206
+0928:trace:seh:RtlUnwindEx rax=000000007fea0000 rbx=0000000014c1fcb0 rcx=0000000014c1f1e0 rdx=00006fffe796fc5d
+0928:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=0000000014c1f1e0  r8=0000000014c1fcb0  r9=0000000000000000
+0928:trace:seh:RtlUnwindEx r10=000000010136fc40 r11=0000000000000001 r12=0000000014c1fe90 r13=0000000014c1ea00
+0928:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=0000000014c1fe90 mxcsr=00001f80
+0928:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 0000000014C1FE90
+092c:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+092c:trace:seh:dispatch_exception  info[0]=0000000000001000
+092c:trace:seh:dispatch_exception  info[1]=000004E0A7C10000
+092c:trace:seh:dispatch_exception  info[2]=000000000000092C
+092c:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001541fdc0 rbp=0000000000000000 eflags=00000206
+092c:trace:seh:dispatch_exception rax=000000001541fe10 rbx=000004e093494b00 rcx=000000001541fde0 rdx=0000000000000000
+092c:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=000000000000092c  r9=000000001541fec0
+092c:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+092c:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+092c:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+092c:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+092c:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001541FCB0, frame=1541fe90 context=000000001541F7C0, dispatch=000000001541F0B0)
+092c:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001541FE90 target_ip=00006FFFE796FC5D
+092c:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+092c:trace:seh:RtlUnwindEx  info[1]=000004e0a7c10000
+092c:trace:seh:RtlUnwindEx  info[2]=000000000000092c
+092c:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001541e8a0 rbp=0000000000000000 eflags=00000206
+092c:trace:seh:RtlUnwindEx rax=000000007fe90000 rbx=000000001541fcb0 rcx=000000001541f1e0 rdx=00006fffe796fc5d
+092c:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001541f1e0  r8=000000001541fcb0  r9=0000000000000000
+092c:trace:seh:RtlUnwindEx r10=000000010146fc40 r11=0000000000000001 r12=000000001541fe90 r13=000000001541ea00
+092c:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001541fe90 mxcsr=00001f80
+092c:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001541FE90
+0930:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0930:trace:seh:dispatch_exception  info[0]=0000000000001000
+0930:trace:seh:dispatch_exception  info[1]=000004E0A8010000
+0930:trace:seh:dispatch_exception  info[2]=0000000000000930
+0930:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=0000000015c1fdc0 rbp=0000000000000000 eflags=00000206
+0930:trace:seh:dispatch_exception rax=0000000015c1fe10 rbx=000004e0938d0500 rcx=0000000015c1fde0 rdx=0000000000000000
+0930:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000930  r9=0000000015c1fec0
+0930:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0930:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0930:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0930:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0930:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=0000000015C1FCB0, frame=15c1fe90 context=0000000015C1F7C0, dispatch=0000000015C1F0B0)
+0930:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=0000000015C1FE90 target_ip=00006FFFE796FC5D
+0930:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0930:trace:seh:RtlUnwindEx  info[1]=000004e0a8010000
+0930:trace:seh:RtlUnwindEx  info[2]=0000000000000930
+0930:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=0000000015c1e8a0 rbp=0000000000000000 eflags=00000206
+0930:trace:seh:RtlUnwindEx rax=000000007fe80000 rbx=0000000015c1fcb0 rcx=0000000015c1f1e0 rdx=00006fffe796fc5d
+0930:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=0000000015c1f1e0  r8=0000000015c1fcb0  r9=0000000000000000
+0930:trace:seh:RtlUnwindEx r10=000000010156fc40 r11=0000000000000001 r12=0000000015c1fe90 r13=0000000015c1ea00
+0930:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=0000000015c1fe90 mxcsr=00001f80
+0930:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 0000000015C1FE90
+08f0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\imagehlp.dll" at 00006FFFEAA70000: builtin
+08f0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\PSAPI.DLL" at 00006FFFFE4D0000: builtin
+08f0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\tier0_s64.dll" at 00006FFFFB760000: native
+08f0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\vstdlib_s64.dll" at 00006FFFFA8B0000: native
+08f0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\MSWSOCK.dll" at 00006FFFFA950000: builtin
+08f0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamclient64.dll" at 00006FFFEAAA0000: native
+08f0:fixme:bcrypt:BCryptGenRandom ignoring selected algorithm
+08f0:fixme:bcrypt:BCryptGenRandom ignoring selected algorithm
+08f0:fixme:bcrypt:BCryptGenRandom ignoring selected algorithm
+08f0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\CFGMGR32.dll" at 00006FFFEA9F0000: builtin
+08f0:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\gameoverlayrenderer64.dll" at 00006FFFE4170000: native
+08f0:fixme:keyboard:NtUserActivateKeyboardLayout Changing user locale is not supported
+[mvk-info] MoltenVK version 1.2.10, supporting Vulkan version 1.2.290.
+	The following 111 Vulkan extensions are supported:
+	VK_KHR_16bit_storage v1
+	VK_KHR_8bit_storage v1
+	VK_KHR_bind_memory2 v1
+	VK_KHR_buffer_device_address v1
+	VK_KHR_calibrated_timestamps v1
+	VK_KHR_copy_commands2 v1
+	VK_KHR_create_renderpass2 v1
+	VK_KHR_dedicated_allocation v3
+	VK_KHR_deferred_host_operations v4
+	VK_KHR_depth_stencil_resolve v1
+	VK_KHR_descriptor_update_template v1
+	VK_KHR_device_group v4
+	VK_KHR_device_group_creation v1
+	VK_KHR_driver_properties v1
+	VK_KHR_dynamic_rendering v1
+	VK_KHR_external_fence v1
+	VK_KHR_external_fence_capabilities v1
+	VK_KHR_external_memory v1
+	VK_KHR_external_memory_capabilities v1
+	VK_KHR_external_semaphore v1
+	VK_KHR_external_semaphore_capabilities v1
+	VK_KHR_fragment_shader_barycentric v1
+	VK_KHR_format_feature_flags2 v2
+	VK_KHR_get_memory_requirements2 v1
+	VK_KHR_get_physical_device_properties2 v2
+	VK_KHR_get_surface_capabilities2 v1
+	VK_KHR_imageless_framebuffer v1
+	VK_KHR_image_format_list v1
+	VK_KHR_incremental_present v2
+	VK_KHR_maintenance1 v2
+	VK_KHR_maintenance2 v1
+	VK_KHR_maintenance3 v1
+	VK_KHR_map_memory2 v1
+	VK_KHR_multiview v1
+	VK_KHR_portability_subset v1
+	VK_KHR_push_descriptor v2
+	VK_KHR_relaxed_block_layout v1
+	VK_KHR_sampler_mirror_clamp_to_edge v3
+	VK_KHR_sampler_ycbcr_conversion v14
+	VK_KHR_separate_depth_stencil_layouts v1
+	VK_KHR_shader_draw_parameters v1
+	VK_KHR_shader_float_controls v4
+	VK_KHR_shader_float16_int8 v1
+	VK_KHR_shader_integer_dot_product v1
+	VK_KHR_shader_non_semantic_info v1
+	VK_KHR_shader_subgroup_extended_types v1
+	VK_KHR_spirv_1_4 v1
+	VK_KHR_storage_buffer_storage_class v1
+	VK_KHR_surface v25
+	VK_KHR_swapchain v70
+	VK_KHR_swapchain_mutable_format v1
+	VK_KHR_synchronization2 v1
+	VK_KHR_timeline_semaphore v2
+	VK_KHR_uniform_buffer_standard_layout v1
+	VK_KHR_variable_pointers v1
+	VK_KHR_vertex_attribute_divisor v1
+	VK_EXT_4444_formats v1
+	VK_EXT_buffer_device_address v2
+	VK_EXT_calibrated_timestamps v2
+	VK_EXT_debug_marker v4
+	VK_EXT_debug_report v10
+	VK_EXT_debug_utils v2
+	VK_EXT_descriptor_indexing v2
+	VK_EXT_extended_dynamic_state v1
+	VK_EXT_extended_dynamic_state2 v1
+	VK_EXT_extended_dynamic_state3 v2
+	VK_EXT_external_memory_host v1
+	VK_EXT_fragment_shader_interlock v1
+	VK_EXT_hdr_metadata v3
+	VK_EXT_headless_surface v1
+	VK_EXT_host_image_copy v1
+	VK_EXT_host_query_reset v1
+	VK_EXT_image_robustness v1
+	VK_EXT_inline_uniform_block v1
+	VK_EXT_layer_settings v2
+	VK_EXT_memory_budget v1
+	VK_EXT_metal_objects v2
+	VK_EXT_metal_surface v1
+	VK_EXT_pipeline_creation_cache_control v3
+	VK_EXT_pipeline_creation_feedback v1
+	VK_EXT_post_depth_coverage v1
+	VK_EXT_private_data v1
+	VK_EXT_robustness2 v1
+	VK_EXT_sample_locations v1
+	VK_EXT_scalar_block_layout v1
+	VK_EXT_separate_stencil_usage v1
+	VK_EXT_shader_atomic_float v1
+	VK_EXT_shader_demote_to_helper_invocation v1
+	VK_EXT_shader_stencil_export v1
+	VK_EXT_shader_subgroup_ballot v1
+	VK_EXT_shader_subgroup_vote v1
+	VK_EXT_shader_viewport_index_layer v1
+	VK_EXT_subgroup_size_control v2
+	VK_EXT_surface_maintenance1 v1
+	VK_EXT_swapchain_colorspace v5
+	VK_EXT_swapchain_maintenance1 v1
+	VK_EXT_texel_buffer_alignment v1
+	VK_EXT_texture_compression_astc_hdr v1
+	VK_EXT_vertex_attribute_divisor v3
+	VK_EXT_transform_feedback v1
+	VK_AMD_gpu_shader_half_float v2
+	VK_AMD_negative_viewport_height v1
+	VK_AMD_shader_image_load_store_lod v1
+	VK_AMD_shader_trinary_minmax v1
+	VK_IMG_format_pvrtc v1
+	VK_INTEL_shader_integer_functions2 v1
+	VK_GOOGLE_display_timing v1
+	VK_MVK_macos_surface v3
+	VK_MVK_moltenvk v37
+	VK_NV_fragment_shader_barycentric v1
+	VK_NV_glsl_shader v1
+[mvk-info] GPU device:
+	model: Apple M3 Pro
+	type: Integrated
+	vendorID: 0x106b
+	deviceID: 0x1a0703f1
+	pipelineCacheUUID: 950A7B52-1A07-03F1-0000-000000000000
+	GPU memory available: 13639 MB
+	GPU memory used: 0 MB
+	Metal Shading Language 3.2
+	supports the following GPU Features:
+		GPU Family Metal 3
+		GPU Family Apple 9
+		GPU Family Apple 8
+		GPU Family Apple 7
+		GPU Family Apple 6
+		GPU Family Apple 5
+		GPU Family Apple 4
+		GPU Family Apple 3
+		GPU Family Apple 2
+		GPU Family Apple 1
+		GPU Family Mac 2
+		GPU Family Mac 1
+		GPU Family Common 3
+		GPU Family Common 2
+		GPU Family Common 1
+		macOS GPU Family 2 v1
+		macOS GPU Family 1 v4
+		macOS GPU Family 1 v3
+		macOS GPU Family 1 v2
+		macOS GPU Family 1 v1
+[mvk-info] Created VkInstance for Vulkan version 1.0.0, as requested by app, with the following 2 Vulkan extensions enabled:
+	VK_KHR_external_memory_capabilities v1
+	VK_KHR_get_physical_device_properties2 v2
+08f0:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\xinput1_4.dll" at 00006FFFEA7D0000: builtin
+0968:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0968:trace:seh:dispatch_exception  info[0]=0000000000001000
+0968:trace:seh:dispatch_exception  info[1]=000004E0AD410000
+0968:trace:seh:dispatch_exception  info[2]=0000000000000968
+0968:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001a5ffdc0 rbp=0000000000000000 eflags=00000206
+0968:trace:seh:dispatch_exception rax=000000001a5ffe10 rbx=000004e0938d0c80 rcx=000000001a5ffde0 rdx=0000000000000000
+0968:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000968  r9=000000001a5ffec0
+0968:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0968:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0968:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0968:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0968:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001A5FFCB0, frame=1a5ffe90 context=000000001A5FF7C0, dispatch=000000001A5FF0B0)
+0968:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001A5FFE90 target_ip=00006FFFE796FC5D
+0968:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0968:trace:seh:RtlUnwindEx  info[1]=000004e0ad410000
+0968:trace:seh:RtlUnwindEx  info[2]=0000000000000968
+0968:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001a5fe8a0 rbp=0000000000000000 eflags=00000206
+0968:trace:seh:RtlUnwindEx rax=000000007fe30000 rbx=000000001a5ffcb0 rcx=000000001a5ff1e0 rdx=00006fffe796fc5d
+0968:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001a5ff1e0  r8=000000001a5ffcb0  r9=0000000000000000
+0968:trace:seh:RtlUnwindEx r10=0000000101a6fc40 r11=0000000000000001 r12=000000001a5ffe90 r13=000000001a5fea00
+0968:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001a5ffe90 mxcsr=00001f80
+0968:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001A5FFE90
+0914:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\mmdevapi.dll" at 00006FFFEAA10000: builtin
+0914:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\winecoreaudio.drv" at 00006FFFEA800000: builtin
+0914:fixme:coreaudio:ca_channel_layout_to_channel_mask Unhandled channel 0xffffffff
+0914:fixme:coreaudio:ca_channel_layout_to_channel_mask Unhandled channel 0xffffffff
+0914:fixme:coreaudio:ca_channel_layout_to_channel_mask Unhandled channel 0xffffffff
+0914:fixme:coreaudio:ca_channel_layout_to_channel_mask Unhandled channel 0xffffffff
+0914:fixme:coreaudio:ca_channel_layout_to_channel_mask Unhandled channel 0xffffffff
+0914:fixme:coreaudio:ca_channel_layout_to_channel_mask Unhandled channel 0xffffffff
+0914:fixme:coreaudio:ca_channel_layout_to_channel_mask Unhandled channel 0xffffffff
+0914:fixme:coreaudio:ca_channel_layout_to_channel_mask Unhandled channel 0xffffffff
+0914:fixme:thread:set_native_thread_name setting other thread name not supported
+0914:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0914:trace:seh:dispatch_exception  info[0]=0000000000001000
+0914:trace:seh:dispatch_exception  info[1]=000004E095C50120
+0914:trace:seh:dispatch_exception  info[2]=0000000000000978
+0914:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001241f750 rbp=4000000000000003 eflags=00000206
+0914:trace:seh:dispatch_exception rax=000000001241f7a0 rbx=0000000000000428 rcx=000000001241f770 rdx=0000000000000000
+0914:trace:seh:dispatch_exception rsi=000004e095c31d28 rdi=000004e095c20008  r8=0000000000000978  r9=000000001241f850
+0914:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=000004e095c205a0 r13=0000000000046000
+0914:trace:seh:dispatch_exception r14=00000000ffff7ffb r15=0000000000018000 mxcsr=00001fa0
+0914:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0914:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0914:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001241F630, frame=1241f820 context=000000001241F140, dispatch=000000001241EA30)
+0914:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001241F820 target_ip=00006FFFE796FC5D
+0914:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0914:trace:seh:RtlUnwindEx  info[1]=000004e095c50120
+0914:trace:seh:RtlUnwindEx  info[2]=0000000000000978
+0914:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001241e220 rbp=0000000000000000 eflags=00000202
+0914:trace:seh:RtlUnwindEx rax=000000007fef0000 rbx=000000001241f630 rcx=000000001241eb60 rdx=00006fffe796fc5d
+0914:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001241eb60  r8=000000001241f630  r9=0000000000000000
+0914:trace:seh:RtlUnwindEx r10=0000000100e6fc40 r11=0000000000000001 r12=000000001241f820 r13=000000001241e380
+0914:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001241f820 mxcsr=00001fa0
+0914:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001241F820
+0914:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0914:trace:seh:dispatch_exception  info[0]=0000000000001000
+0914:trace:seh:dispatch_exception  info[1]=000004E095C501A0
+0914:trace:seh:dispatch_exception  info[2]=000000000000097C
+0914:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001241f6e0 rbp=4000000000000001 eflags=00000202
+0914:trace:seh:dispatch_exception rax=000000001241f730 rbx=0000000000000430 rcx=000000001241f700 rdx=0000000000000000
+0914:trace:seh:dispatch_exception rsi=000004e095cc02d0 rdi=0000000000000000  r8=000000000000097c  r9=000000001241f7e0
+0914:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=000004e095c205a0 r13=0000000000046000
+0914:trace:seh:dispatch_exception r14=00000000ffff7ffa r15=0000000000014000 mxcsr=00001fa0
+0914:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0914:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0914:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001241F5B0, frame=1241f7b0 context=000000001241F0C0, dispatch=000000001241E9B0)
+0914:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001241F7B0 target_ip=00006FFFE796FC5D
+0914:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0914:trace:seh:RtlUnwindEx  info[1]=000004e095c501a0
+0914:trace:seh:RtlUnwindEx  info[2]=000000000000097c
+0914:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001241e1a0 rbp=0000000000000000 eflags=00000206
+0914:trace:seh:RtlUnwindEx rax=000000007fef0000 rbx=000000001241f5b0 rcx=000000001241eae0 rdx=00006fffe796fc5d
+0914:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001241eae0  r8=000000001241f5b0  r9=0000000000000000
+0914:trace:seh:RtlUnwindEx r10=0000000100e6fc40 r11=0000000000000001 r12=000000001241f7b0 r13=000000001241e300
+0914:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001241f7b0 mxcsr=00001fa0
+0914:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001241F7B0
+0914:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0914:trace:seh:dispatch_exception  info[0]=0000000000001000
+0914:trace:seh:dispatch_exception  info[1]=000004E095C50200
+0914:trace:seh:dispatch_exception  info[2]=0000000000000984
+0914:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001241f940 rbp=4000000000000002 eflags=00000202
+0914:trace:seh:dispatch_exception rax=000000001241f990 rbx=000000000000043c rcx=000000001241f960 rdx=0000000000000000
+0914:trace:seh:dispatch_exception rsi=000004e095fb0110 rdi=000004e095c20008  r8=0000000000000984  r9=000000001241fa40
+0914:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0914:trace:seh:dispatch_exception r14=00000000ffff7ffd r15=0000000000018000 mxcsr=00001fa0
+0914:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0914:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0914:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001241F830, frame=1241fa10 context=000000001241F340, dispatch=000000001241EC30)
+0914:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001241FA10 target_ip=00006FFFE796FC5D
+0914:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0914:trace:seh:RtlUnwindEx  info[1]=000004e095c50200
+0914:trace:seh:RtlUnwindEx  info[2]=0000000000000984
+0914:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001241e420 rbp=0000000000000000 eflags=00000202
+0914:trace:seh:RtlUnwindEx rax=000000007fef0000 rbx=000000001241f830 rcx=000000001241ed60 rdx=00006fffe796fc5d
+0914:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001241ed60  r8=000000001241f830  r9=0000000000000000
+0914:trace:seh:RtlUnwindEx r10=0000000100e6fc40 r11=0000000000000001 r12=000000001241fa10 r13=000000001241e580
+0914:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001241fa10 mxcsr=00001fa0
+0914:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001241FA10
+0914:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0914:trace:seh:dispatch_exception  info[0]=0000000000001000
+0914:trace:seh:dispatch_exception  info[1]=000004E095C50260
+0914:trace:seh:dispatch_exception  info[2]=0000000000000988
+0914:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001241f860 rbp=4000000000000003 eflags=00000206
+0914:trace:seh:dispatch_exception rax=000000001241f8b0 rbx=0000000000000450 rcx=000000001241f880 rdx=0000000000000000
+0914:trace:seh:dispatch_exception rsi=000004e095fd0180 rdi=000004e095c20008  r8=0000000000000988  r9=000000001241f960
+0914:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000800 r13=0000000000000000
+0914:trace:seh:dispatch_exception r14=00000000ffff7ffd r15=0000000000018000 mxcsr=00001fa0
+0914:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0914:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0914:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001241F730, frame=1241f930 context=000000001241F240, dispatch=000000001241EB30)
+0914:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001241F930 target_ip=00006FFFE796FC5D
+0914:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0914:trace:seh:RtlUnwindEx  info[1]=000004e095c50260
+0914:trace:seh:RtlUnwindEx  info[2]=0000000000000988
+0914:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001241e320 rbp=0000000000000000 eflags=00000202
+0914:trace:seh:RtlUnwindEx rax=000000007fef0000 rbx=000000001241f730 rcx=000000001241ec60 rdx=00006fffe796fc5d
+0914:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001241ec60  r8=000000001241f730  r9=0000000000000000
+0914:trace:seh:RtlUnwindEx r10=0000000100e6fc40 r11=0000000000000001 r12=000000001241f930 r13=000000001241e480
+0914:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001241f930 mxcsr=00001fa0
+0914:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001241F930
+0914:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0914:trace:seh:dispatch_exception  info[0]=0000000000001000
+0914:trace:seh:dispatch_exception  info[1]=000004E095C502C0
+0914:trace:seh:dispatch_exception  info[2]=000000000000098C
+0914:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001241f950 rbp=4000000000000003 eflags=00000206
+0914:trace:seh:dispatch_exception rax=000000001241f9a0 rbx=000000000000045c rcx=000000001241f970 rdx=0000000000000000
+0914:trace:seh:dispatch_exception rsi=000004e0ad520160 rdi=000004e0ad520008  r8=000000000000098c  r9=000000001241fa50
+0914:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000800 r13=0000000000000000
+0914:trace:seh:dispatch_exception r14=00000000ffff7ffd r15=0000000000018000 mxcsr=00001fa0
+0914:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0914:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0914:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001241F830, frame=1241fa20 context=000000001241F340, dispatch=000000001241EC30)
+0914:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001241FA20 target_ip=00006FFFE796FC5D
+0914:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0914:trace:seh:RtlUnwindEx  info[1]=000004e095c502c0
+0914:trace:seh:RtlUnwindEx  info[2]=000000000000098c
+0914:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001241e420 rbp=0000000000000000 eflags=00000202
+0914:trace:seh:RtlUnwindEx rax=000000007fef0000 rbx=000000001241f830 rcx=000000001241ed60 rdx=00006fffe796fc5d
+0914:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001241ed60  r8=000000001241f830  r9=0000000000000000
+0914:trace:seh:RtlUnwindEx r10=0000000100e6fc40 r11=0000000000000001 r12=000000001241fa20 r13=000000001241e580
+0914:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001241fa20 mxcsr=00001fa0
+0914:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001241FA20
+0990:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0990:trace:seh:dispatch_exception  info[0]=0000000000001000
+0990:trace:seh:dispatch_exception  info[1]=000004E0B3410000
+0990:trace:seh:dispatch_exception  info[2]=0000000000000990
+0990:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001e5ffdc0 rbp=0000000000000000 eflags=00000206
+0990:trace:seh:dispatch_exception rax=000000001e5ffe10 rbx=000004e0938d1900 rcx=000000001e5ffde0 rdx=0000000000000000
+0990:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=0000000000000990  r9=000000001e5ffec0
+0990:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+0990:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+0990:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0990:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0990:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001E5FFCB0, frame=1e5ffe90 context=000000001E5FF7C0, dispatch=000000001E5FF0B0)
+0990:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001E5FFE90 target_ip=00006FFFE796FC5D
+0990:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+0990:trace:seh:RtlUnwindEx  info[1]=000004e0b3410000
+0990:trace:seh:RtlUnwindEx  info[2]=0000000000000990
+0990:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001e5fe8a0 rbp=0000000000000000 eflags=00000206
+0990:trace:seh:RtlUnwindEx rax=0000000005040000 rbx=000000001e5ffcb0 rcx=000000001e5ff1e0 rdx=00006fffe796fc5d
+0990:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001e5ff1e0  r8=000000001e5ffcb0  r9=0000000000000000
+0990:trace:seh:RtlUnwindEx r10=000000010226fc40 r11=0000000000000001 r12=000000001e5ffe90 r13=000000001e5fea00
+0990:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001e5ffe90 mxcsr=00001f80
+0990:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001E5FFE90
+0990:fixme:keyboard:NtUserActivateKeyboardLayout Changing user locale is not supported
+info:  Maximum supported feature level: D3D_FEATURE_LEVEL_11_1
+info:  Using feature level D3D_FEATURE_LEVEL_11_1
+08f0:trace:seh:GetModuleBaseNameA 9, L"d3d11.dll"
+warn:  MakeWindowAssociation: Ignoring flags 2
+09a8:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+09a8:trace:seh:dispatch_exception  info[0]=0000000000001000
+09a8:trace:seh:dispatch_exception  info[1]=000004E0BB410000
+09a8:trace:seh:dispatch_exception  info[2]=00000000000009A8
+09a8:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=00000000205ffdc0 rbp=0000000000000000 eflags=00000206
+09a8:trace:seh:dispatch_exception rax=00000000205ffe10 rbx=000004e0938d1e00 rcx=00000000205ffde0 rdx=0000000000000000
+09a8:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=00000000000009a8  r9=00000000205ffec0
+09a8:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+09a8:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+09a8:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+09a8:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+09a8:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=00000000205FFCB0, frame=205ffe90 context=00000000205FF7C0, dispatch=00000000205FF0B0)
+09a8:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=00000000205FFE90 target_ip=00006FFFE796FC5D
+09a8:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+09a8:trace:seh:RtlUnwindEx  info[1]=000004e0bb410000
+09a8:trace:seh:RtlUnwindEx  info[2]=00000000000009a8
+09a8:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=00000000205fe8a0 rbp=0000000000000000 eflags=00000206
+09a8:trace:seh:RtlUnwindEx rax=0000000004fe0000 rbx=00000000205ffcb0 rcx=00000000205ff1e0 rdx=00006fffe796fc5d
+09a8:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=00000000205ff1e0  r8=00000000205ffcb0  r9=0000000000000000
+09a8:trace:seh:RtlUnwindEx r10=000000010286fc40 r11=0000000000000001 r12=00000000205ffe90 r13=00000000205fea00
+09a8:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=00000000205ffe90 mxcsr=00001f80
+09a8:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 00000000205FFE90
+08f4:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\grGraniteQuartzFast.dll" at 00006FFFE40B0000: native
+08c0:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+08c0:trace:seh:dispatch_exception  info[0]=0000000000001000
+08c0:trace:seh:dispatch_exception  info[1]=000004E0934203A0
+08c0:trace:seh:dispatch_exception  info[2]=00000000000008C0
+08c0:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000000041f1d0 rbp=000000000041f348 eflags=00000202
+08c0:trace:seh:dispatch_exception rax=000000000041f220 rbx=000004e0934203a0 rcx=000000000041f1f0 rdx=0000000000000000
+08c0:trace:seh:dispatch_exception rsi=00006fffe7cd50c0 rdi=00006fffe7d8d0f8  r8=00000000000008c0  r9=000000000041f2d0
+08c0:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000ad0f70
+08c0:trace:seh:dispatch_exception r14=0000000000000000 r15=000000000100ab48 mxcsr=00001fa5
+08c0:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+08c0:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+08c0:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000000041F0B0, frame=41f2a0 context=000000000041EBC0, dispatch=000000000041E4B0)
+08c0:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000000041F2A0 target_ip=00006FFFE796FC5D
+08c0:trace:seh:RtlUnwindEx  info[0]=0000000000001000
+08c0:trace:seh:RtlUnwindEx  info[1]=000004e0934203a0
+08c0:trace:seh:RtlUnwindEx  info[2]=00000000000008c0
+08c0:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000000041dca0 rbp=0000000000000000 eflags=00000206
+08c0:trace:seh:RtlUnwindEx rax=000000007ffc0000 rbx=000000000041f0b0 rcx=000000000041e5e0 rdx=00006fffe796fc5d
+08c0:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000000041e5e0  r8=000000000041f0b0  r9=0000000000000000
+08c0:trace:seh:RtlUnwindEx r10=00000001000ffd00 r11=0000000000000001 r12=000000000041f2a0 r13=000000000041de00
+08c0:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000000041f2a0 mxcsr=00001fa5
+08c0:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000000041F2A0
+090c:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 00000000047F6430, 8192, 000000001141D7BC, 0)
+090c:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 0000000004807B40, 8192, 000000001141D42C, 0)
+090c:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 00000000048AF590, 8192, 000000001141CF1C, 0)
+090c:fixme:nls:GetFileMUIPath stub: 0x10, L"C:\\windows\\system32\\tzres.dll", (null), 000000001141E5F0, 00000000047E6050, 000000001141E5F8, 000000001141E5E8
+090c:fixme:nls:GetFileMUIPath stub: 0x10, L"C:\\windows\\system32\\tzres.dll", (null), 000000001141E5F0, 00000000047E6050, 000000001141E5F8, 000000001141E5E8
+090c:fixme:nls:GetFileMUIPath stub: 0x10, L"C:\\windows\\system32\\tzres.dll", (null), 000000001141E5F0, 00000000047E6050, 000000001141E5F8, 000000001141E5E8
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.dll" at 0000000102A70000: native
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System.Core\\4.0.0.0__b77a5c561934e089\\System.Core.dll" at 0000000021480000: native
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System\\4.0.0.0__b77a5c561934e089\\System.dll" at 0000000021590000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.DotNet.AutoGenerated.dll" at 0000000102D00000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Engine.dll" at 0000000102D10000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Engine.AutoGenerated.dll" at 0000000102D90000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.ScreenSystem.dll" at 0000000102E50000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.InputSystem.dll" at 0000000102E60000: native
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System.Numerics.Vectors\\4.0.0.0__b03f5f7f11d50a3a\\System.Numerics.Vectors.dll" at 0000000025AD0000: native
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System.Numerics\\4.0.0.0__b77a5c561934e089\\System.Numerics.dll" at 0000000025AE0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Core.dll" at 0000000102E80000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.PlatformService.dll" at 0000000102F00000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.ModuleManager.dll" at 0000000102F10000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.ObjectSystem.dll" at 0000000102F20000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.SaveSystem.dll" at 0000000102F30000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\Newtonsoft.Json.dll" at 0000000025BC0000: native
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System.Net.Http\\4.0.0.0__b03f5f7f11d50a3a\\System.Net.Http.dll" at 0000000025C70000: native
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System.Xml\\4.0.0.0__b77a5c561934e089\\System.Xml.dll" at 0000000025CA0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.PlayerServices.dll" at 0000000102F60000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Localization.dll" at 0000000102F70000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.PSAI.dll" at 0000000102FB0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.Diamond.dll" at 0000000102FD0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Diamond.dll" at 0000000103030000: native
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\WineMono.Security\\4.0.0.0__0738eb9f132ed756\\WineMono.Security.dll" at 0000000025FB0000: native
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System.Configuration\\4.0.0.0__b03f5f7f11d50a3a\\System.Configuration.dll" at 0000000025FF0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Network.dll" at 0000000103050000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Diamond.AccessProvider.Test.dll" at 0000000103070000: native
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System.Xml.Linq\\4.0.0.0__b77a5c561934e089\\System.Xml.Linq.dll" at 0000000026030000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.AutoGenerated.dll" at 0000000103080000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.AchievementSystem.dll" at 00000001030E0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.ActivitySystem.dll" at 00000001030F0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.PlatformService.Steam.dll" at 0000000103100000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\Steamworks.NET.dll" at 0000000103110000: native
+090c:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 00000000222C9E80, 8192, 000000001141BDDC, 0)
+090c:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 00000000222C9E80, 8192, 000000001141BDCC, 0)
+090c:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 00000000222C9E80, 8192, 000000001141BDCC, 0)
+090c:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 00000000222C9E80, 8192, 000000001141CE5C, 0)
+090c:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 000000002230BCA0, 8192, 000000001141CB5C, 0)
+090c:fixme:ntdll:EtwEventSetInformation (deadbeef, 2, 00006FFFEC0E4304, 31) stub
+090c:fixme:bcrypt:BCryptGenRandom ignoring selected algorithm
+09dc:fixme:kernelbase:AppPolicyGetThreadInitializationType FFFFFFFFFFFFFFFA, 000000002700FF50
+09dc:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+09dc:trace:seh:dispatch_exception  info[0]=0000000000001000
+09dc:trace:seh:dispatch_exception  info[1]=00006FFFEBE6B910
+09dc:trace:seh:dispatch_exception  info[2]=00000000000009DC
+09dc:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000002700fde0 rbp=0000000000000000 eflags=00000202
+09dc:trace:seh:dispatch_exception rax=000000002700fe30 rbx=00000000267a0028 rcx=000000002700fe00 rdx=0000000000000000
+09dc:trace:seh:dispatch_exception rsi=0000000000000000 rdi=0000000000000000  r8=00000000000009dc  r9=000000002700fee0
+09dc:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000000000 r13=0000000000000000
+09dc:trace:seh:dispatch_exception r14=0000000000000000 r15=0000000000000000 mxcsr=00001f80
+09dc:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+09dc:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+09dc:trace:seh:call_seh_handlers calling handler 00006FFFEBA7B8B0 (rec=000000002700FCB0, frame=2700feb0 context=000000002700F7C0, dispatch=000000002700F0B0)
+09dc:trace:seh:call_seh_handlers handler at 00006FFFEBA7B8B0 returned 0
+09dc:fixme:bcrypt:BCryptGenRandom ignoring selected algorithm
+090c:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WSOCK32.dll" at 00006FFFFA970000: builtin
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\x86_64\\libmono-btls-shared.dll" at 00006FFFE2B80000: native
+090c:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\rsaenh.dll" at 00006FFFE92E0000: builtin
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\Native\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.View.dll" at 0000000103270000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.ViewModelCollection.dll" at 00000001032E0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Core.ViewModelCollection.dll" at 0000000103360000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\Native\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.GauntletUI.AutoGenerated.0.dll" at 0000000103380000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\Native\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.GauntletUI.AutoGenerated.1.dll" at 0000000103450000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\Native\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.GauntletUI.dll" at 00000001035B0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.TwoDimension.dll" at 00000001035F0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.GauntletUI.dll" at 0000000103610000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.Engine.GauntletUI.dll" at 0000000103670000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\Native\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.Platform.PC.dll" at 0000000103680000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\SandBox\\bin\\Win64_Shipping_Client\\SandBox.dll" at 0000000103690000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.CampaignSystem.dll" at 00000001037E0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\SandBox\\bin\\Win64_Shipping_Client\\SandBox.ViewModelCollection.dll" at 0000000103D50000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\SandBox\\bin\\Win64_Shipping_Client\\SandBox.View.dll" at 0000000103DA0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.CampaignSystem.ViewModelCollection.dll" at 0000000103E10000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\SandBox\\bin\\Win64_Shipping_Client\\SandBox.GauntletUI.AutoGenerated.0.dll" at 0000000103F90000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\SandBox\\bin\\Win64_Shipping_Client\\SandBox.GauntletUI.AutoGenerated.1.dll" at 00000001045F0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\SandBox\\bin\\Win64_Shipping_Client\\SandBox.GauntletUI.dll" at 0000000104870000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\StoryMode\\bin\\Win64_Shipping_Client\\StoryMode.dll" at 00000001048B0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\StoryMode\\bin\\Win64_Shipping_Client\\StoryMode.ViewModelCollection.dll" at 0000000104940000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\StoryMode\\bin\\Win64_Shipping_Client\\StoryMode.View.dll" at 0000000104950000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\StoryMode\\bin\\Win64_Shipping_Client\\StoryMode.GauntletUI.AutoGenerated.dll" at 0000000104960000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\StoryMode\\bin\\Win64_Shipping_Client\\StoryMode.GauntletUI.dll" at 0000000104980000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\CustomBattle\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.CustomBattle.dll" at 0000000104990000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.GauntletUI.Data.dll" at 0000000104CC0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.MountAndBlade.GauntletUI.Widgets.dll" at 0000000104CD0000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.GauntletUI.PrefabSystem.dll" at 0000000104D80000: native
+090c:trace:loaddll:build_module Loaded L"C:\\Program Files (x86)\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\bin\\Win64_Shipping_Client\\TaleWorlds.GauntletUI.ExtraWidgets.dll" at 0000000104D90000: native
+09e4:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 000000002BECB9A0, 8192, 000000002CBBCABC, 0)
+09e4:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 000000002BECDBA0, 8192, 000000002CBBCABC, 0)
+09e4:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 000000002BECDBA0, 8192, 000000002CBBCAFC, 0)
+09e4:fixme:ver:GetCurrentPackageId (000000002CBBE1C0 0000000000000000): stub
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System.Runtime.Serialization\\4.0.0.0__b77a5c561934e089\\System.Runtime.Serialization.dll" at 000000002E570000: native
+info:  Setting display mode: 2704x1690@120
+08f0:fixme:vulkan:NtGdiDdDDIEscape (0xdabf770): stub
+info:  Setting display mode: 2704x1690@120
+08f0:fixme:vulkan:NtGdiDdDDIEscape (0xdabfa00): stub
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\WineMono.I18N\\4.0.0.0__0738eb9f132ed756\\WineMono.I18N.dll" at 000000002A270000: native
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\WineMono.I18N.West\\4.0.0.0__0738eb9f132ed756\\WineMono.I18N.West.dll" at 00000000267C0000: native
+08f0:fixme:vulkan:NtGdiDdDDIEscape (0xdabf940): stub
+info:  Setting display mode: 2704x1690@120
+08f0:fixme:vulkan:NtGdiDdDDIEscape (0xdabf770): stub
+info:  Setting display mode: 2704x1690@120
+08f0:fixme:vulkan:NtGdiDdDDIEscape (0xdabfa00): stub
+090c:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System.IO.Compression\\4.0.0.0__b77a5c561934e089\\System.IO.Compression.dll" at 000000002E130000: native
+08f0:trace:seh:EnumProcessModulesEx (FFFFFFFFFFFFFFFF, 000000000DABD3A0, 8192, 000000000DABF3B0, 0)
+08f0:trace:seh:GetModuleBaseNameA 14, L"Bannerlord.exe"
+08f0:trace:seh:GetModuleBaseNameA 9, L"ntdll.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"kernel32.dll"
+08f0:trace:seh:GetModuleBaseNameA 14, L"kernelbase.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"mscoree.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"advapi32.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"msvcrt.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"sechost.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"ucrtbase.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"dbghelp.dll"
+08f0:trace:seh:GetModuleBaseNameA 9, L"ole32.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"combase.dll"
+08f0:trace:seh:GetModuleBaseNameA 9, L"gdi32.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"user32.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"win32u.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"rpcrt4.dll"
+08f0:trace:seh:GetModuleBaseNameA 9, L"coml2.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"shell32.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"shlwapi.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"shcore.dll"
+08f0:trace:seh:GetModuleBaseNameA 9, L"imm32.dll"
+08f0:trace:seh:GetModuleBaseNameA 22, L"libmono-2.0-x86_64.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"bcrypt.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"WS2_32.dll"
+08f0:trace:seh:GetModuleBaseNameA 9, L"WINMM.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"msacm32.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"OLEAUT32.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"VERSION.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"fusion.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"mscorlib.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"winemac.drv"
+08f0:trace:seh:GetModuleBaseNameA 11, L"uxtheme.dll"
+08f0:trace:seh:GetModuleBaseNameA 30, L"TaleWorlds.Starter.Library.dll"
+08f0:trace:seh:GetModuleBaseNameA 15, L"netstandard.dll"
+08f0:trace:seh:GetModuleBaseNameA 21, L"TaleWorlds.DotNet.dll"
+08f0:trace:seh:GetModuleBaseNameA 22, L"TaleWorlds.Library.dll"
+08f0:trace:seh:GetModuleBaseNameA 21, L"TaleWorlds.Native.dll"
+08f0:trace:seh:GetModuleBaseNameA 8, L"dxgi.dll"
+08f0:trace:seh:GetModuleBaseNameA 13, L"winemetal.dll"
+08f0:trace:seh:GetModuleBaseNameA 9, L"d3d11.dll"
+08f0:trace:seh:GetModuleBaseNameA 18, L"D3DCOMPILER_47.dll"
+08f0:trace:seh:GetModuleBaseNameA 15, L"XINPUT9_1_0.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"PhysX_64.dll"
+08f0:trace:seh:GetModuleBaseNameA 16, L"VCRUNTIME140.dll"
+08f0:trace:seh:GetModuleBaseNameA 18, L"PhysXCommon_64.dll"
+08f0:trace:seh:GetModuleBaseNameA 19, L"PhysXCooking_64.dll"
+08f0:trace:seh:GetModuleBaseNameA 22, L"PhysXFoundation_64.dll"
+08f0:trace:seh:GetModuleBaseNameA 15, L"steam_api64.dll"
+08f0:trace:seh:GetModuleBaseNameA 25, L"EOSSDK-Win64-Shipping.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"IPHLPAPI.DLL"
+08f0:trace:seh:GetModuleBaseNameA 10, L"dnsapi.dll"
+08f0:trace:seh:GetModuleBaseNameA 7, L"nsi.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"CRYPT32.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"WINTRUST.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"Secur32.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"WINHTTP.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"jsproxy.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"MSVCP140.dll"
+08f0:trace:seh:GetModuleBaseNameA 18, L"VCRUNTIME140_1.dll"
+08f0:trace:seh:GetModuleBaseNameA 17, L"mono-2.0-sgen.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"grCore.dll"
+08f0:trace:seh:GetModuleBaseNameA 13, L"grGranite.dll"
+08f0:trace:seh:GetModuleBaseNameA 17, L"grGraniteDX11.dll"
+08f0:trace:seh:GetModuleBaseNameA 15, L"amd_ags_x64.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"GfeSDK.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"SETUPAPI.dll"
+08f0:trace:seh:GetModuleBaseNameA 7, L"HID.DLL"
+08f0:trace:seh:GetModuleBaseNameA 10, L"MSV1_0.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"netapi32.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"netutils.dll"
+08f0:trace:seh:GetModuleBaseNameA 13, L"concrt140.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"msdia140.dll"
+08f0:trace:seh:GetModuleBaseNameA 17, L"steamclient64.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"imagehlp.dll"
+08f0:trace:seh:GetModuleBaseNameA 9, L"PSAPI.DLL"
+08f0:trace:seh:GetModuleBaseNameA 13, L"tier0_s64.dll"
+08f0:trace:seh:GetModuleBaseNameA 15, L"vstdlib_s64.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"MSWSOCK.dll"
+08f0:trace:seh:GetModuleBaseNameA 25, L"gameoverlayrenderer64.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"CFGMGR32.dll"
+08f0:trace:seh:GetModuleBaseNameA 13, L"xinput1_4.dll"
+08f0:trace:seh:GetModuleBaseNameA 12, L"mmdevapi.dll"
+08f0:trace:seh:GetModuleBaseNameA 17, L"winecoreaudio.drv"
+08f0:trace:seh:GetModuleBaseNameA 23, L"grGraniteQuartzFast.dll"
+08f0:trace:seh:GetModuleBaseNameA 28, L"TaleWorlds.MountAndBlade.dll"
+08f0:trace:seh:GetModuleBaseNameA 15, L"System.Core.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"System.dll"
+08f0:trace:seh:GetModuleBaseNameA 35, L"TaleWorlds.DotNet.AutoGenerated.dll"
+08f0:trace:seh:GetModuleBaseNameA 21, L"TaleWorlds.Engine.dll"
+08f0:trace:seh:GetModuleBaseNameA 35, L"TaleWorlds.Engine.AutoGenerated.dll"
+08f0:trace:seh:GetModuleBaseNameA 27, L"TaleWorlds.ScreenSystem.dll"
+08f0:trace:seh:GetModuleBaseNameA 26, L"TaleWorlds.InputSystem.dll"
+08f0:trace:seh:GetModuleBaseNameA 27, L"System.Numerics.Vectors.dll"
+08f0:trace:seh:GetModuleBaseNameA 19, L"System.Numerics.dll"
+08f0:trace:seh:GetModuleBaseNameA 19, L"TaleWorlds.Core.dll"
+08f0:trace:seh:GetModuleBaseNameA 30, L"TaleWorlds.PlatformService.dll"
+08f0:trace:seh:GetModuleBaseNameA 28, L"TaleWorlds.ModuleManager.dll"
+08f0:trace:seh:GetModuleBaseNameA 27, L"TaleWorlds.ObjectSystem.dll"
+08f0:trace:seh:GetModuleBaseNameA 25, L"TaleWorlds.SaveSystem.dll"
+08f0:trace:seh:GetModuleBaseNameA 19, L"Newtonsoft.Json.dll"
+08f0:trace:seh:GetModuleBaseNameA 19, L"System.Net.Http.dll"
+08f0:trace:seh:GetModuleBaseNameA 14, L"System.Xml.dll"
+08f0:trace:seh:GetModuleBaseNameA 29, L"TaleWorlds.PlayerServices.dll"
+08f0:trace:seh:GetModuleBaseNameA 27, L"TaleWorlds.Localization.dll"
+08f0:trace:seh:GetModuleBaseNameA 19, L"TaleWorlds.PSAI.dll"
+08f0:trace:seh:GetModuleBaseNameA 36, L"TaleWorlds.MountAndBlade.Diamond.dll"
+08f0:trace:seh:GetModuleBaseNameA 22, L"TaleWorlds.Diamond.dll"
+08f0:trace:seh:GetModuleBaseNameA 21, L"WineMono.Security.dll"
+08f0:trace:seh:GetModuleBaseNameA 24, L"System.Configuration.dll"
+08f0:trace:seh:GetModuleBaseNameA 22, L"TaleWorlds.Network.dll"
+08f0:trace:seh:GetModuleBaseNameA 42, L"TaleWorlds.Diamond.AccessProvider.Test.dll"
+08f0:trace:seh:GetModuleBaseNameA 19, L"System.Xml.Linq.dll"
+08f0:trace:seh:GetModuleBaseNameA 42, L"TaleWorlds.MountAndBlade.AutoGenerated.dll"
+08f0:trace:seh:GetModuleBaseNameA 32, L"TaleWorlds.AchievementSystem.dll"
+08f0:trace:seh:GetModuleBaseNameA 29, L"TaleWorlds.ActivitySystem.dll"
+08f0:trace:seh:GetModuleBaseNameA 36, L"TaleWorlds.PlatformService.Steam.dll"
+08f0:trace:seh:GetModuleBaseNameA 18, L"Steamworks.NET.dll"
+08f0:trace:seh:GetModuleBaseNameA 23, L"libmono-btls-shared.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"WSOCK32.dll"
+08f0:trace:seh:GetModuleBaseNameA 10, L"rsaenh.dll"
+08f0:trace:seh:GetModuleBaseNameA 33, L"TaleWorlds.MountAndBlade.View.dll"
+08f0:trace:seh:GetModuleBaseNameA 48, L"TaleWorlds.MountAndBlade.ViewModelCollection.dll"
+08f0:trace:seh:GetModuleBaseNameA 39, L"TaleWorlds.Core.ViewModelCollection.dll"
+08f0:trace:seh:GetModuleBaseNameA 55, L"TaleWorlds.MountAndBlade.GauntletUI.AutoGenerated.0.dll"
+08f0:trace:seh:GetModuleBaseNameA 55, L"TaleWorlds.MountAndBlade.GauntletUI.AutoGenerated.1.dll"
+08f0:trace:seh:GetModuleBaseNameA 39, L"TaleWorlds.MountAndBlade.GauntletUI.dll"
+08f0:trace:seh:GetModuleBaseNameA 27, L"TaleWorlds.TwoDimension.dll"
+08f0:trace:seh:GetModuleBaseNameA 25, L"TaleWorlds.GauntletUI.dll"
+08f0:trace:seh:GetModuleBaseNameA 32, L"TaleWorlds.Engine.GauntletUI.dll"
+08f0:trace:seh:GetModuleBaseNameA 40, L"TaleWorlds.MountAndBlade.Platform.PC.dll"
+08f0:trace:seh:GetModuleBaseNameA 11, L"SandBox.dll"
+08f0:trace:seh:GetModuleBaseNameA 29, L"TaleWorlds.CampaignSystem.dll"
+08f0:trace:seh:GetModuleBaseNameA 31, L"SandBox.ViewModelCollection.dll"
+08f0:trace:seh:GetModuleBaseNameA 16, L"SandBox.View.dll"
+08f0:trace:seh:GetModuleBaseNameA 49, L"TaleWorlds.CampaignSystem.ViewModelCollection.dll"
+08f0:trace:seh:GetModuleBaseNameA 38, L"SandBox.GauntletUI.AutoGenerated.0.dll"
+08f0:trace:seh:GetModuleBaseNameA 38, L"SandBox.GauntletUI.AutoGenerated.1.dll"
+08f0:trace:seh:GetModuleBaseNameA 22, L"SandBox.GauntletUI.dll"
+08f0:trace:seh:GetModuleBaseNameA 13, L"StoryMode.dll"
+08f0:trace:seh:GetModuleBaseNameA 33, L"StoryMode.ViewModelCollection.dll"
+08f0:trace:seh:GetModuleBaseNameA 18, L"StoryMode.View.dll"
+08f0:trace:seh:GetModuleBaseNameA 38, L"StoryMode.GauntletUI.AutoGenerated.dll"
+08f0:trace:seh:GetModuleBaseNameA 24, L"StoryMode.GauntletUI.dll"
+08f0:trace:seh:GetModuleBaseNameA 41, L"TaleWorlds.MountAndBlade.CustomBattle.dll"
+08f0:trace:seh:GetModuleBaseNameA 30, L"TaleWorlds.GauntletUI.Data.dll"
+08f0:trace:seh:GetModuleBaseNameA 47, L"TaleWorlds.MountAndBlade.GauntletUI.Widgets.dll"
+08f0:trace:seh:GetModuleBaseNameA 38, L"TaleWorlds.GauntletUI.PrefabSystem.dll"
+08f0:trace:seh:GetModuleBaseNameA 38, L"TaleWorlds.GauntletUI.ExtraWidgets.dll"
+08f0:trace:seh:GetModuleBaseNameA 32, L"System.Runtime.Serialization.dll"
+08f0:trace:seh:GetModuleBaseNameA 17, L"WineMono.I18N.dll"
+08f0:trace:seh:GetModuleBaseNameA 22, L"WineMono.I18N.West.dll"
+08f0:trace:seh:GetModuleBaseNameA 25, L"System.IO.Compression.dll"
+0918:fixme:keyboard:NtUserActivateKeyboardLayout Changing user locale is not supported
+08fc:fixme:keyboard:NtUserActivateKeyboardLayout Changing user locale is not supported
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+09dc:fixme:winsock:convert_control_headers Unhandled IPPROTO_IP message header type 27
+08f0:trace:loaddll:build_module Loaded L"Y:\\Applications\\CrossOver.app\\Contents\\SharedSupport\\CrossOver\\share\\wine\\mono\\wine-mono-9.4.0\\lib\\mono\\gac\\System.Data\\4.0.0.0__b77a5c561934e089\\System.Data.dll" at 000000003B540000: native
+0984:trace:seh:dispatch_exception code=406d1388 (EXCEPTION_WINE_NAME_THREAD) flags=0 addr=00006FFFFFC1CF77
+0984:trace:seh:dispatch_exception  info[0]=000004E000001000
+0984:trace:seh:dispatch_exception  info[1]=000004E0B2C41300
+0984:trace:seh:dispatch_exception  info[2]=0000000000000A7C
+0984:trace:seh:dispatch_exception rip=00006fffffc1cf77 rsp=000000001cbfe800 rbp=4000000000000003 eflags=00000206
+0984:trace:seh:dispatch_exception rax=000000001cbfe850 rbx=00000000000008d0 rcx=000000001cbfe820 rdx=0000000000000000
+0984:trace:seh:dispatch_exception rsi=000004e0b2d94f10 rdi=0000000000000000  r8=0000000000000a7c  r9=000000001cbfe900
+0984:trace:seh:dispatch_exception r10=0000000000000000 r11=0000000000000202 r12=0000000000010008 r13=000004e0f251ed00
+0984:trace:seh:dispatch_exception r14=00000000ffff7ffc r15=000000000001c000 mxcsr=00001fa0
+0984:trace:seh:call_vectored_handlers calling handler at 00006FFFE8240C10 code=406d1388 flags=0
+0984:trace:seh:call_vectored_handlers handler at 00006FFFE8240C10 returned 0
+0984:trace:seh:call_seh_handlers calling handler 00006FFFE7C3D75F (rec=000000001CBFE6F0, frame=1cbfe8d0 context=000000001CBFE200, dispatch=000000001CBFDAF0)
+0984:trace:seh:RtlUnwindEx code=406d1388 flags=2 end_frame=000000001CBFE8D0 target_ip=00006FFFE796FC5D
+0984:trace:seh:RtlUnwindEx  info[0]=000004e000001000
+0984:trace:seh:RtlUnwindEx  info[1]=000004e0b2c41300
+0984:trace:seh:RtlUnwindEx  info[2]=0000000000000a7c
+0984:trace:seh:RtlUnwindEx rip=00006ffffff73d42 rsp=000000001cbfd2e0 rbp=0000000000000000 eflags=00000202
+0984:trace:seh:RtlUnwindEx rax=000000007fde0000 rbx=000000001cbfe6f0 rcx=000000001cbfdc20 rdx=00006fffe796fc5d
+0984:trace:seh:RtlUnwindEx rsi=00006fffe7f24064 rdi=000000001cbfdc20  r8=000000001cbfe6f0  r9=0000000000000000
+0984:trace:seh:RtlUnwindEx r10=0000000101f6fc40 r11=0000000000000001 r12=000000001cbfe8d0 r13=000000001cbfd440
+0984:trace:seh:RtlUnwindEx r14=00006ffffffaed00 r15=000000001cbfe8d0 mxcsr=00001fa0
+0984:trace:seh:RtlRestoreContext returning to 00006FFFE796FC5D stack 000000001CBFE8D0
+08f0:trace:loaddll:free_modref Unloaded module L"C:\\Program Files (x86)\\Steam\\steamclient64.dll" : native
+08f0:trace:loaddll:free_modref Unloaded module L"C:\\windows\\system32\\MSWSOCK.dll" : builtin
+08f0:trace:loaddll:free_modref Unloaded module L"C:\\Program Files (x86)\\Steam\\vstdlib_s64.dll" : native
+08f0:trace:loaddll:free_modref Unloaded module L"C:\\Program Files (x86)\\Steam\\tier0_s64.dll" : native
+08f0:trace:loaddll:free_modref Unloaded module L"C:\\windows\\system32\\imagehlp.dll" : builtin
+08f0:fixme:vulkan:NtGdiDdDDIEscape (0xdabfba0): stub

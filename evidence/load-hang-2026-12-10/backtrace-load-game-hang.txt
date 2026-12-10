@@ -1,0 +1,718 @@
+Backtracing for thread 0a74 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe51a7830 in msvcp140 (+0x17830)
+  5 0x006fffe7118ece in taleworlds.native (+0x28ece)
+  6 0x006fffe7118215 in taleworlds.native (+0x28215)
+  7 0x006fffe7118716 in taleworlds.native (+0x28716)
+
+Backtracing for thread 0a7c in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db) (0000000000000000)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d) (0000000000000000)
+  4 0x006fffe82b74b2 in libmono-2.0-x86_64 (+0x2a74b2) (0000000000000000)
+  5 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  6 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0a80 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e4fb in kernelbase (+0x6e4fb) (0000000000000000)
+  3 0x006fffe82b9bd3 in libmono-2.0-x86_64 (+0x2a9bd3) (0000000000000000)
+  4 0x006fffe82b98ed in libmono-2.0-x86_64 (+0x2a98ed)
+  5 0x006fffe825af4d in libmono-2.0-x86_64 (+0x24af4d)
+  6 0x006fffe821cf94 in libmono-2.0-x86_64 (+0x20cf94) (0000000000000000)
+  7 0x006fffe821cd55 in libmono-2.0-x86_64 (+0x20cd55) (0000000000000000)
+  8 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  9 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0a84 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574)
+  1 0x006ffffff76c58 in ntdll (+0x36c58)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe51df83d in msvcp140 (+0x4f83d)
+  5 0x006fffe51a76ff in msvcp140 (+0x176ff)
+  6 0x006fffe711c8cb in taleworlds.native (+0x2c8cb)
+  7 0x006fffe71b255e in taleworlds.native (+0xc255e)
+  8 0x006fffe716eb56 in taleworlds.native (+0x7eb56)
+  9 0x006fffe712487c in taleworlds.native (+0x3487c)
+  10 0x006fffe711675c in taleworlds.native (+0x2675c)
+  11 0x006fffe7319357 in taleworlds.native (+0x229357)
+  12 0x006fffe731908b in taleworlds.native (+0x22908b) (0000000000000000)
+  13 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  14 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  15 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0a88 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4dfb4 in ntdll (+0xdfb4)
+  1 0x006fffffc6f35c in kernelbase (+0x5f35c)
+  2 0x006fffe73b9550 in taleworlds.native (+0x2c9550)
+  3 0x006fffe724842d in taleworlds.native (+0x15842d)
+  4 0x006fffe7249893 in taleworlds.native (+0x159893)
+  5 0x006fffe7319a6b in taleworlds.native (+0x229a6b) (0000000000000000)
+  6 0x006fffe731908b in taleworlds.native (+0x22908b) (0000000000000000)
+  7 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  8 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  9 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0a8c in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe73190e5 in taleworlds.native (+0x2290e5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0a90 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe73190e5 in taleworlds.native (+0x2290e5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0a94 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe73190e5 in taleworlds.native (+0x2290e5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0a98 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe73190e5 in taleworlds.native (+0x2290e5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0a9c in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe73190e5 in taleworlds.native (+0x2290e5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0aa0 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe73190e5 in taleworlds.native (+0x2290e5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0aa4 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe73190e5 in taleworlds.native (+0x2290e5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0aa8 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe73190e5 in taleworlds.native (+0x2290e5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0aac in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe73190e5 in taleworlds.native (+0x2290e5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0ab0 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe71371b5 in taleworlds.native (+0x471b5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0ab4 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe71371b5 in taleworlds.native (+0x471b5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0ab8 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe71371b5 in taleworlds.native (+0x471b5) (0000000000000000)
+  4 0x006fffe7319098 in taleworlds.native (+0x229098) (0000000000000000)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0abc in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574)
+  1 0x006ffffff76c58 in ntdll (+0x36c58)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe51df83d in msvcp140 (+0x4f83d)
+  5 0x006fffe51a76ff in msvcp140 (+0x176ff)
+  6 0x006fffe7145bd0 in taleworlds.native (+0x55bd0)
+  7 0x006fffe713712b in taleworlds.native (+0x4712b)
+  8 0x006fffe7136eee in taleworlds.native (+0x46eee)
+  9 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  10 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  11 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0ac0 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4ee34 in ntdll (+0xee34)
+  1 0x006fffffc3c2fc in kernelbase (+0x2c2fc)
+  2 0x006fffe714003e in taleworlds.native (+0x5003e)
+  3 0x006fffe713712b in taleworlds.native (+0x4712b)
+  4 0x006fffe7136eee in taleworlds.native (+0x46eee)
+  5 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0ac4 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574)
+  1 0x006ffffff76c58 in ntdll (+0x36c58)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe51df83d in msvcp140 (+0x4f83d)
+  5 0x006fffe51a76ff in msvcp140 (+0x176ff)
+  6 0x006fffe711c8cb in taleworlds.native (+0x2c8cb)
+  7 0x006fffe7136f60 in taleworlds.native (+0x46f60)
+  8 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  9 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  10 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0ac8 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4dcb4 in ntdll (+0xdcb4) (0000000000000000)
+  1 0x006fffffc22dd2 in kernelbase (+0x12dd2) (0000000000000000)
+  2 0x006ffffba85503 in hid (+0x5503) (0000000000000000)
+  3 0x006ffffba8198a in hid (+0x198a)
+  4 0x006fffe425e320 in gameoverlayrenderer64 (+0xce320)
+  5 0x006fffe425ebd4 in gameoverlayrenderer64 (+0xcebd4)
+  6 0x006fffe7ac2680 in taleworlds.native (+0x9d2680)
+  7 0x006fffffa10c4a in ucrtbase (+0x20c4a) (0000000000000000)
+  8 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  9 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0acc in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e)
+  3 0x006fffe7ac10e5 in taleworlds.native (+0x9d10e5)
+  4 0x006fffffa10c4a in ucrtbase (+0x20c4a) (0000000000000000)
+  5 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  6 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0ad0 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006fffff50e214 in win32u (+0xe214)
+  1 0x006fffea663a97 in xinput1_4 (+0x3a97)
+  2 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  3 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0ad4 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e)
+  3 0x006fffff94fd80 in rpcrt4 (+0x3fd80)
+  4 0x006fffff9388e3 in rpcrt4 (+0x288e3)
+  5 0x006fffff937193 in rpcrt4 (+0x27193)
+  6 0x006fffff92376d in rpcrt4 (+0x1376d)
+  7 0x006fffff923d2c in rpcrt4 (+0x13d2c) (0000000000000000)
+  8 0x006fffff92fe1d in rpcrt4 (+0x1fe1d) (0000000000000000)
+  9 0x006fffff94e87c in rpcrt4 (+0x3e87c) (0000000000000000)
+  10 0x006fffff933268 in rpcrt4 (+0x23268) (0000000000000000)
+  11 0x006fffff91529b in rpcrt4 (+0x529b) (0000000000000000)
+  12 0x006fffffadab47 in sechost (+0xab47) (0000000000000000)
+  13 0x006fffffad8bc8 in sechost (+0x8bc8) (0000000000000000)
+  14 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  15 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0adc in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574)
+  1 0x006ffffff76c58 in ntdll (+0x36c58)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe51df83d in msvcp140 (+0x4f83d)
+  5 0x006fffe51a76ff in msvcp140 (+0x176ff)
+  6 0x006fffe711c8cb in taleworlds.native (+0x2c8cb)
+  7 0x006fffe7136f60 in taleworlds.native (+0x46f60)
+  8 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  9 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  10 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0ae4 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4e4f4 in ntdll (+0xe4f4)
+  1 0x006fffffc60b42 in kernelbase (+0x50b42)
+  2 0x006fffea6c16ea in mmdevapi (+0x116ea)
+  3 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  4 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0af0 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006fffea6c387c in mmdevapi (+0x1387c) (0000000000000000)
+  1 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  2 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0af4 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4dfb4 in ntdll (+0xdfb4) (0000000000000000)
+  1 0x006fffffc6f35c in kernelbase (+0x5f35c) (0000000000000000)
+  2 0x006fffe793091a in taleworlds.native (+0x84091a) (0000000000000000)
+  3 0x006fffe792f3ea in taleworlds.native (+0x83f3ea) (0000000000000000)
+  4 0x006fffe792fa39 in taleworlds.native (+0x83fa39) (0000000000000000)
+  5 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0af8 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe79cda89 in taleworlds.native (+0x8dda89) (0000000000000000)
+  4 0x006fffe792f3d1 in taleworlds.native (+0x83f3d1) (0000000000000000)
+  5 0x006fffe792fa39 in taleworlds.native (+0x83fa39) (0000000000000000)
+  6 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  7 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  8 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0afc in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe793065f in taleworlds.native (+0x84065f) (0000000000000000)
+  4 0x006fffe7a6f963 in taleworlds.native (+0x97f963) (0000000000000000)
+  5 0x006fffe792f3d1 in taleworlds.native (+0x83f3d1) (0000000000000000)
+  6 0x006fffe792fa39 in taleworlds.native (+0x83fa39) (0000000000000000)
+  7 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  8 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  9 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b00 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe793065f in taleworlds.native (+0x84065f) (0000000000000000)
+  4 0x006fffe7aadbbb in taleworlds.native (+0x9bdbbb) (0000000000000000)
+  5 0x006fffe792f3d1 in taleworlds.native (+0x83f3d1) (0000000000000000)
+  6 0x006fffe792fa39 in taleworlds.native (+0x83fa39) (0000000000000000)
+  7 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  8 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  9 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b04 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e)
+  3 0x006fffe793065f in taleworlds.native (+0x84065f)
+  4 0x006fffe7aac5e7 in taleworlds.native (+0x9bc5e7)
+  5 0x006fffe792f3d1 in taleworlds.native (+0x83f3d1) (0000000000000000)
+  6 0x006fffe792fa39 in taleworlds.native (+0x83fa39) (0000000000000000)
+  7 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  8 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  9 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b08 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574)
+  1 0x006ffffff76c58 in ntdll (+0x36c58)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe51df83d in msvcp140 (+0x4f83d)
+  5 0x006fffe51a76ff in msvcp140 (+0x176ff)
+  6 0x006fffe711c8cb in taleworlds.native (+0x2c8cb)
+  7 0x006fffe726c972 in taleworlds.native (+0x17c972) (0000000000000000)
+  8 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  9 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  10 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b10 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e27e in kernelbase (+0x6e27e)
+  3 0x006fffe6df9979 in d3d11 (+0x99979)
+  4 0x006fffe6df9c1d in d3d11 (+0x99c1d)
+  5 0x006fffe6dfa2c6 in d3d11 (+0x9a2c6)
+  6 0x006fffe6fc1ddc in d3d11 (+0x261ddc)
+  7 0x006fffe6da7e36 in d3d11 (+0x47e36)
+  8 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  9 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  10 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b14 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e27e in kernelbase (+0x6e27e)
+  3 0x006fffe6df9979 in d3d11 (+0x99979)
+  4 0x006fffe6df9c1d in d3d11 (+0x99c1d)
+  5 0x006fffe6dfa2c6 in d3d11 (+0x9a2c6)
+  6 0x006fffe6fc1ddc in d3d11 (+0x261ddc)
+  7 0x006fffe6da85f2 in d3d11 (+0x485f2)
+  8 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  9 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  10 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b18 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006fffec483116 in winemetal (+0x3116) (0000000000000000)
+  1 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  2 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  3 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b1c in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe6e1cc69 in d3d11 (+0xbcc69)
+  5 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b20 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe6e1cc69 in d3d11 (+0xbcc69)
+  5 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b24 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574)
+  1 0x006ffffff76c58 in ntdll (+0x36c58)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe51df83d in msvcp140 (+0x4f83d)
+  5 0x006fffe51a76ff in msvcp140 (+0x176ff)
+  6 0x006fffe711c8cb in taleworlds.native (+0x2c8cb)
+  7 0x006fffe7136f60 in taleworlds.native (+0x46f60)
+  8 0x006fffe7319ebe in taleworlds.native (+0x229ebe) (0000000000000000)
+  9 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  10 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b28 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe6e1cc69 in d3d11 (+0xbcc69)
+  5 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0b44 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffeb35047f in steamclient64 (+0xb1047f) (0000000000000000)
+  4 0x006fffeb351503 in steamclient64 (+0xb11503) (0000000000000000)
+  5 0x006fffeb34b18b in steamclient64 (+0xb0b18b) (0000000000000000)
+  6 0x006fffeb843163 in steamclient64 (+0x1003163) (0000000000000000)
+  7 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  8 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0bc4 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e4fb in kernelbase (+0x6e4fb)
+  3 0x006fffe82b9b7e in libmono-2.0-x86_64 (+0x2a9b7e)
+  4 0x006fffe8227f43 in libmono-2.0-x86_64 (+0x217f43)
+  5 0x006fffe8217be0 in libmono-2.0-x86_64 (+0x207be0)
+  6 0x006fffe81b479d in libmono-2.0-x86_64 (+0x1a479d)
+
+Backtracing for thread 0bc8 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4e934 in ntdll (+0xe934)
+  1 0x006fffffc35ae2 in kernelbase (+0x25ae2)
+
+Backtracing for thread 0bcc in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e4fb in kernelbase (+0x6e4fb)
+  3 0x006fffff9c1d08 in ws2_32 (+0x11d08)
+  4 0x006fffe82c4545 in libmono-2.0-x86_64 (+0x2b4545)
+  5 0x006fffe8221530 in libmono-2.0-x86_64 (+0x211530)
+  6 0x006fffe8220f28 in libmono-2.0-x86_64 (+0x210f28)
+  7 0x006fffe821cf94 in libmono-2.0-x86_64 (+0x20cf94) (0000000000000000)
+  8 0x006fffe821cd55 in libmono-2.0-x86_64 (+0x20cd55) (0000000000000000)
+  9 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  10 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0bd0 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db) (0000000000000000)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d) (0000000000000000)
+  4 0x006fffe7886c96 in taleworlds.native (+0x796c96) (0000000000000000)
+  5 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0bd4 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db) (0000000000000000)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d) (0000000000000000)
+  4 0x006fffe7886c96 in taleworlds.native (+0x796c96) (0000000000000000)
+  5 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0bd8 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db) (0000000000000000)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d) (0000000000000000)
+  4 0x006fffe7886c96 in taleworlds.native (+0x796c96) (0000000000000000)
+  5 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0bdc in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db) (0000000000000000)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d) (0000000000000000)
+  4 0x006fffe7886c96 in taleworlds.native (+0x796c96) (0000000000000000)
+  5 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0be0 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db) (0000000000000000)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d) (0000000000000000)
+  4 0x006fffe7886c96 in taleworlds.native (+0x796c96) (0000000000000000)
+  5 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0be4 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db) (0000000000000000)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d) (0000000000000000)
+  4 0x006fffe7886c96 in taleworlds.native (+0x796c96) (0000000000000000)
+  5 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0be8 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db) (0000000000000000)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d) (0000000000000000)
+  4 0x006fffe7886c96 in taleworlds.native (+0x796c96) (0000000000000000)
+  5 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0bec in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e49e in kernelbase (+0x6e49e) (0000000000000000)
+  3 0x006fffe793065f in taleworlds.native (+0x84065f) (0000000000000000)
+  4 0x006fffe792f3b1 in taleworlds.native (+0x83f3b1) (0000000000000000)
+  5 0x006fffe792fa39 in taleworlds.native (+0x83fa39) (0000000000000000)
+  6 0x006fffffa10e4a in ucrtbase (+0x20e4a) (0000000000000000)
+  7 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  8 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0c14 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574)
+  1 0x006ffffff76c58 in ntdll (+0x36c58)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe82cc00a in libmono-2.0-x86_64 (+0x2bc00a)
+  5 0x006fffe815abd2 in libmono-2.0-x86_64 (+0x14abd2)
+  6 0x006fffe821cf94 in libmono-2.0-x86_64 (+0x20cf94) (0000000000000000)
+  7 0x006fffe821cd55 in libmono-2.0-x86_64 (+0x20cd55) (0000000000000000)
+  8 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  9 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0c1c in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f5d4 in ntdll (+0xf5d4)
+  1 0x006fffffc7e3f0 in kernelbase (+0x6e3f0)
+  2 0x006fffffc7e4fb in kernelbase (+0x6e4fb) (0000000000000000)
+  3 0x006fffe82b9bd3 in libmono-2.0-x86_64 (+0x2a9bd3) (0000000000000000)
+  4 0x006fffe82b98ed in libmono-2.0-x86_64 (+0x2a98ed)
+  5 0x006fffe815b3ad in libmono-2.0-x86_64 (+0x14b3ad)
+  6 0x006fffe821cf94 in libmono-2.0-x86_64 (+0x20cf94) (0000000000000000)
+  7 0x006fffe821cd55 in libmono-2.0-x86_64 (+0x20cd55) (0000000000000000)
+  8 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  9 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 002c in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe6e1cc69 in d3d11 (+0xbcc69)
+  5 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0028 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe6e1cc69 in d3d11 (+0xbcc69)
+  5 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 00bc in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe6e1cc69 in d3d11 (+0xbcc69)
+  5 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0108 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe6e1cc69 in d3d11 (+0xbcc69)
+  5 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0048 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4f574 in ntdll (+0xf574) (0000000000000000)
+  1 0x006ffffff76c58 in ntdll (+0x36c58) (0000000000000000)
+  2 0x006ffffff728db in ntdll (+0x328db)
+  3 0x006fffffc6f44d in kernelbase (+0x5f44d)
+  4 0x006fffe6e1cc69 in d3d11 (+0xbcc69)
+  5 0x006fffe6ee7256 in d3d11 (+0x187256) (0000000000000000)
+  6 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  7 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+
+Backtracing for thread 0160 in process 0a70 (C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe):
+Backtrace:
+=>0 0x006ffffff4fb05 in ntdll (+0xfb05) (0000000000000000)
+  1 0x006ffffff4faf8 in ntdll (+0xfaf8) (0000000000000000)
+  2 0x006fffffed4819 in kernel32 (+0x14819) (0000000000000000)
+  3 0x006ffffff4fa9b in ntdll (+0xfa9b) (0000000000000000)
+WineDbg can't debug several processes at once.
+Either 'detach' from current one, or use another instance of WineDbg
+
+warning: could not attach to 0b30
+WineDbg can't debug several processes at once.
+Either 'detach' from current one, or use another instance of WineDbg
+
+warning: could not attach to 0b30
+WineDbg can't debug several processes at once.
+Either 'detach' from current one, or use another instance of WineDbg
+
+warning: could not attach to 0b30
+WineDbg can't debug several processes at once.
+Either 'detach' from current one, or use another instance of WineDbg
+
+warning: could not attach to 0b30
+WineDbg can't debug several processes at once.
+Either 'detach' from current one, or use another instance of WineDbg
+
+warning: could not attach to 0144
+WineDbg can't debug several processes at once.
+Either 'detach' from current one, or use another instance of WineDbg
+
+warning: could not attach to 0144
+WineDbg can't debug several processes at once.
+Either 'detach' from current one, or use another instance of WineDbg
+
+warning: could not attach to 0158

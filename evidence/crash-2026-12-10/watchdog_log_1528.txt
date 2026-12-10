@@ -1,0 +1,64 @@
+CrashDumper Configuration
+	PID: 			1528
+	Dump Directory: 	C:\ProgramData\Mount and Blade II Bannerlord\crashes
+	Log Directory: 		C:\ProgramData\Mount and Blade II Bannerlord\logs
+	Maximum Dump Count: 	2147483647
+	Full memory dump: 	False
+	Published Build: 	True
+	Server Build: 	False
+Waiting for an exception event...
+Crash occurred. Asking for dump.
+Caught Exception! Taking dump...
+ExceptionRecord:
+ExceptionCode: 0xC0000005
+ExceptionFlags: 0x0
+ExceptionAddress: 0x6fffe4b1790f
+NumberParameters: 2
+Parameter-0: 0x0 == 0
+Parameter-1: 0xffffffff00600701 == 18446744069420877569
+Parameter-2: 0x0 == 0
+Parameter-3: 0x0 == 0
+Parameter-4: 0x100000000 == 4294967296
+Parameter-5: 0x1100000000 == 73014444032
+Parameter-6: 0xa4 == 164
+Parameter-7: 0x19e430 == 1696816
+Parameter-8: 0x2a1f76cbf8e1 == 46314625431777
+Parameter-9: 0x19e574 == 1697140
+Parameter-10: 0x19e618 == 1697304
+Parameter-11: 0x19e570 == 1697136
+Parameter-12: 0x0 == 0
+Parameter-13: 0x19e430 == 1696816
+Parameter-14: 0x12b5c60 == 19618912
+
+Writing stack only dump... This may take a while...
+Dump file created at C:\ProgramData\Mount and Blade II Bannerlord\crashes\2026-12-10_11.02.47\dump.dmp.
+Skipping stack resolution since cdb path not given.
+Caught Exception! Taking dump...
+ExceptionRecord:
+ExceptionCode: 0xC0000005
+ExceptionFlags: 0x0
+ExceptionAddress: 0x6fffe4b1790f
+NumberParameters: 2
+Parameter-0: 0x0 == 0
+Parameter-1: 0xffffffff00600701 == 18446744069420877569
+Parameter-2: 0x0 == 0
+Parameter-3: 0x0 == 0
+Parameter-4: 0x100000000 == 4294967296
+Parameter-5: 0x1100000000 == 73014444032
+Parameter-6: 0xa4 == 164
+Parameter-7: 0x19e430 == 1696816
+Parameter-8: 0x2a1f76cbf8e1 == 46314625431777
+Parameter-9: 0x19e574 == 1697140
+Parameter-10: 0x19e618 == 1697304
+Parameter-11: 0x19e570 == 1697136
+Parameter-12: 0x0 == 0
+Parameter-13: 0x19e430 == 1696816
+Parameter-14: 0x12b5c60 == 19618912
+
+Included Committed and Private Heap Regions
+0 virtual memory regions with sizeof 0MB are included.
+Included Managed Heap Regions
+Managed heap with sizeof 0MB are included.
+Writing dump... This may take a while...
+Dump file created at C:\ProgramData\Mount and Blade II Bannerlord\crashes\2026-12-10_11.02.47\dump.dmp.
+Thread ID writing is skipped

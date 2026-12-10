@@ -1,0 +1,44 @@
+Starting new log file...
+[12:02:31.541] 10 Dec 2026 Thursday 12:02 LOCAL TIME ZONE
+[12:02:31.542] Computer: MACHINE User: crossover
+[12:02:31.542] Build Version: 125802
+[12:02:31.683] Loading xml file: $BASE/Modules/BirthAndDeath/SubModule.xml.
+[12:02:31.683] Loading xml file: $BASE/Modules/CustomBattle/SubModule.xml.
+[12:02:31.684] Loading xml file: $BASE/Modules/Multiplayer/SubModule.xml.
+[12:02:31.684] Loading xml file: $BASE/Modules/Native/SubModule.xml.
+[12:02:31.684] Loading xml file: $BASE/Modules/SandBox/SubModule.xml.
+[12:02:31.684] Loading xml file: $BASE/Modules/SandBoxCore/SubModule.xml.
+[12:02:31.684] Loading xml file: $BASE/Modules/StoryMode/SubModule.xml.
+[12:02:31.685] Loading xml file: $BASE/Modules/Native/SubModule.xml.
+[12:02:31.686] Loading xml file: $BASE/Modules/SandBoxCore/SubModule.xml.
+[12:02:31.688] Loading xml file: $BASE/Modules/SandBox/SubModule.xml.
+[12:02:31.690] Loading xml file: $BASE/Modules/StoryMode/SubModule.xml.
+[12:02:31.691] Loading xml file: $BASE/Modules/CustomBattle/SubModule.xml.
+[12:02:34.226] Command Args: /singleplayer _MODULES_*Native*SandBoxCore*Sandbox*StoryMode*CustomBattle*_MODULES_ /continuegame
+[12:02:34.226] try_to_get_cache_save_privilege result : 1
+[12:02:34.384] Loading xml file: $BASE/Modules/Native/ModuleData/project.mbproj.
+[12:02:34.385] reading sound_files xml files
+[12:02:34.385] file: ModuleData/soundfiles.xml
+[12:02:34.385] Loading xml file: $BASE/Modules/Native/ModuleData/soundfiles.xml.
+[12:02:34.451] rglShader_manager::read_compressed_shader_cache_package : 0.203013
+[12:02:34.452] Loading xml file: $BASE/Modules/Native/ModuleData/project.mbproj.
+[12:02:34.453] reading physics_material xml files
+[12:02:34.453] file: ModuleData/physics_materials.xml
+[12:02:34.453] Loading xml file: $BASE/Modules/Native/ModuleData/physics_materials.xml.
+[12:02:34.454] Loading xml file: $BASE/Modules/SandBox/ModuleData/project.mbproj.
+[12:02:34.455] reading physics_material xml files
+[12:02:34.455] Loading xml file: $BASE/Modules/StoryMode/ModuleData/project.mbproj.
+[12:02:34.455] reading physics_material xml files
+[12:02:34.455] Loading xml file: $BASE/Modules/Native/ModuleData/project.mbproj.
+[12:02:34.456] reading physics_material xml files
+[12:02:34.456] file: ModuleData/physics_materials.xml
+[12:02:34.456] Loading xml file: $BASE/Modules/Native/ModuleData/physics_materials.xml.
+[12:02:34.457] Loading xml file: $BASE/Modules/SandBox/ModuleData/project.mbproj.
+[12:02:34.457] reading physics_material xml files
+[12:02:34.457] Loading xml file: $BASE/Modules/StoryMode/ModuleData/project.mbproj.
+[12:02:34.457] reading physics_material xml files
+[12:02:34.546] Selected graphics adapter: [0] AMD Compatibility Mode
+[12:02:36.857] Loading xml file: $BASE/Modules/SandBox/ModuleData/project.mbproj.
+[12:02:36.858] reading sound_files xml files
+[12:02:36.858] Loading xml file: $BASE/Modules/StoryMode/ModuleData/project.mbproj.
+[12:02:36.858] reading sound_files xml files

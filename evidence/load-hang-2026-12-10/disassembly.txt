@@ -1,0 +1,86 @@
+# TaleWorlds.Native.dll (build 125802), ImageBase 0x180000000. objdump -d excerpts.
+
+## Main thread: waits on condvar until flag 0x180dae258 is set (return address native+0xc255e)
+1800c2500:     	movq	0xcddc59(%rip), %r15    # 0x180da0160
+1800c2507:     	leaq	0xcebcfa(%rip), %rsi    # 0x180dae208
+1800c250e:     	nop
+1800c2510:     	movq	%rsi, 0x38(%rsp)
+1800c2515:     	movb	$0x0, 0x40(%rsp)
+1800c251a:     	movq	%rsi, %rcx
+1800c251d:     	callq	*0x96731d(%rip)         # 0x180a29840
+1800c2523:     	testl	%eax, %eax
+1800c2525:     	je	0x1800c252f <WotsMainNativeCoreCLR+0x99daf>
+1800c2527:     	movl	%eax, %ecx
+1800c2529:     	callq	*0x967301(%rip)         # 0x180a29830
+1800c252f:     	movb	$0x1, 0x40(%rsp)
+1800c2534:     	movzbl	0xcebd1d(%rip), %eax    # 0x180dae258
+1800c253b:     	cmpb	$0x1, %al
+1800c253d:     	je	0x1800c25ac <WotsMainNativeCoreCLR+0x99e2c>
+1800c253f:     	movq	$0x1, 0x70(%rsp)
+1800c2548:     	leaq	0x70(%rsp), %r8
+1800c254d:     	leaq	0x38(%rsp), %rdx
+1800c2552:     	leaq	0xcebc67(%rip), %rcx    # 0x180dae1c0
+1800c2559:     	callq	0x18002c820 <WotsMainNativeCoreCLR+0x40a0>
+1800c255e:     	movzbl	0xcebcf3(%rip), %ebx    # 0x180dae258
+1800c2565:     	movb	$0x0, 0xcebcec(%rip)    # 0x180dae258
+1800c256c:     	cmpb	$0x0, 0x40(%rsp)
+
+## Render thread: per queued item calls 0x1802c91a0 (return address native+0x15842d)
+180158400:     	movslq	0x80a8(%rsi), %rax
+180158407:     	shlq	$0x5, %rax
+18015840b:     	movq	0x8008(%rax,%rsi), %rax
+180158413:     	movq	(%rdi,%rax), %rbx
+180158417:     	movq	0xc47d22(%rip), %rax    # 0x180da0140
+18015841e:     	movq	%rbx, %rdx
+180158421:     	movq	0x1cd8(%rax), %rcx
+180158428:     	callq	0x1802c91a0 <WotsMainNativeCoreCLR+0x2a0a20>
+18015842d:     	movw	$0x0, 0x60(%rbx)
+180158433:     	incl	%r14d
+
+## 0x1802c91a0: GetData poll loops. vtable+0xe8 on ID3D11DeviceContext = GetData (index 29).
+## DataSize 0x10 = D3D11_QUERY_DATA_TIMESTAMP_DISJOINT, 0x8 = UINT64 timestamp. Loop: while (GetData(..., 0) != S_OK) Sleep(1) (IAT 0x180a292b8 = KERNEL32!Sleep, resolved from the import table).
+1802c91de:     	movq	%rdx, %rsi
+1802c91e1:     	movq	%rcx, %r14
+1802c91e4:     	movq	0x8420(%rcx), %rcx
+1802c91eb:     	movq	(%rcx), %rax
+1802c91ee:     	xorl	%r12d, %r12d
+1802c91f1:     	movl	%r12d, 0x20(%rsp)
+1802c91f6:     	leal	0x10(%r12), %r9d
+1802c91fb:     	leaq	0x50(%rsp), %r8
+1802c9200:     	movq	0x68(%rdx), %rdx
+1802c9204:     	callq	*0xe8(%rax)
+1802c920a:     	testl	%eax, %eax
+1802c920c:     	je	0x1802c9243 <WotsMainNativeCoreCLR+0x2a0ac3>
+1802c920e:     	nop
+1802c9210:     	movl	$0x1, %ecx
+1802c9215:     	callq	*0x76009d(%rip)         # 0x180a292b8
+1802c921b:     	movq	0x8420(%r14), %rcx
+1802c9222:     	movq	(%rcx), %rax
+1802c9225:     	movl	%r12d, 0x20(%rsp)
+1802c922a:     	movl	$0x10, %r9d
+1802c9230:     	leaq	0x50(%rsp), %r8
+1802c9235:     	movq	0x68(%rsi), %rdx
+1802c9239:     	callq	*0xe8(%rax)
+1802c923f:     	testl	%eax, %eax
+1802c9241:     	jne	0x1802c9210 <WotsMainNativeCoreCLR+0x2a0a90>
+1802c9243:     	movq	%r12, 0x40(%rsp)
+1802c9248:     	movq	0x8420(%r14), %rcx
+1802c924f:     	movq	(%rcx), %rax
+1802c9252:     	movl	%r12d, 0x20(%rsp)
+1802c9257:     	movl	$0x8, %r9d
+1802c925d:     	leaq	0x40(%rsp), %r8
+1802c9262:     	movq	0x70(%rsi), %rdx
+1802c9266:     	callq	*0xe8(%rax)
+1802c926c:     	testl	%eax, %eax
+1802c926e:     	je	0x1802c92a3 <WotsMainNativeCoreCLR+0x2a0b23>
+1802c9270:     	movl	$0x1, %ecx
+1802c9275:     	callq	*0x76003d(%rip)         # 0x180a292b8
+1802c927b:     	movq	0x8420(%r14), %rcx
+1802c9282:     	movq	(%rcx), %rax
+1802c9285:     	movl	%r12d, 0x20(%rsp)
+1802c928a:     	movl	$0x8, %r9d
+1802c9290:     	leaq	0x40(%rsp), %r8
+1802c9295:     	movq	0x70(%rsi), %rdx
+1802c9299:     	callq	*0xe8(%rax)
+1802c929f:     	testl	%eax, %eax
+1802c92a1:     	jne	0x1802c9270 <WotsMainNativeCoreCLR+0x2a0af0>

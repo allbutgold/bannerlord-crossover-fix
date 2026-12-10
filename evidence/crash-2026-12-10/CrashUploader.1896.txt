@@ -1,0 +1,2 @@
+[12/10/2026 12:02:53 PM][INFO]: Uploader crash list file = C:\ProgramData\Mount and Blade II Bannerlord\logs\crashlist.txt
+[12/10/2026 12:03:01 PM][ERROR]: Cannot parse dxdiag output.Index was outside the bounds of the array.

@@ -1,0 +1,41 @@
+﻿
+Loading assembly: TaleWorlds.MountAndBlade.Launcher.Steam.dll
+
+Assembly load result: SUCCESS
+ResourceDepot:CollectResources: ../../Modules/Native/LauncherGUI/
+
+Resolving: TaleWorlds.MountAndBlade.Launcher.Library.XmlSerializers, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+Loading assembly: TaleWorlds.MountAndBlade.Launcher.Library.XmlSerializers.dll
+
+ERROR: TaleWorlds.MountAndBlade.Launcher.Library.XmlSerializers.dll: Could not load file or assembly 'TaleWorlds.MountAndBlade.Launcher.Library.XmlSerializers.dll' or one of its dependencies.
+Assembly load result: NULL
+Resolving: TaleWorlds.MountAndBlade.Launcher.Library.XmlSerializers
+Loading assembly: TaleWorlds.MountAndBlade.Launcher.Library.XmlSerializers.dll
+
+ERROR: TaleWorlds.MountAndBlade.Launcher.Library.XmlSerializers.dll: Could not load file or assembly 'TaleWorlds.MountAndBlade.Launcher.Library.XmlSerializers.dll' or one of its dependencies.
+Assembly load result: NULL
+Loading FiraSansExtraCondensed-Regular font, at: ..\..\Modules\Native\LauncherGUI\Fonts\FiraSansExtraCondensed-Regular/FiraSansExtraCondensed-Regular.fnt
+Couldn't find default language(INVALID) in language map.
+ASSERT!
+Couldn't find default language(INVALID) in language map.
+LoadWithFullPath  subModulePath = ..\..\Modules\BirthAndDeath/SubModule.xml
+LoadWithFullPath  subModulePath = ..\..\Modules\CustomBattle/SubModule.xml
+LoadWithFullPath  subModulePath = ..\..\Modules\Multiplayer/SubModule.xml
+Couldn't find .dll: ..\..\Modules\Multiplayer\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.Multiplayer.GDK.dll
+Couldn't find .dll: ..\..\Modules\Multiplayer\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.DedicatedServer.dll
+Couldn't find .dll: ..\..\Modules\Multiplayer\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.DedicatedCommunityServer.dll
+Couldn't find .dll: ..\..\Modules\Multiplayer\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.DedicatedCustomServer.dll
+Couldn't find .dll: ..\..\Modules\Multiplayer\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.DedicatedCustomServer.Official.dll
+Couldn't find .dll: ..\..\Modules\Multiplayer\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.DedicatedCustomServer.WebPanel.dll
+Couldn't find .dll: ..\..\Modules\Multiplayer\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.ListedServer.MapServer.dll
+LoadWithFullPath  subModulePath = ..\..\Modules\Native/SubModule.xml
+Couldn't find .dll: ..\..\Modules\Native\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.Platform.PS.dll
+Couldn't find .dll: ..\..\Modules\Native\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.Platform.GDK.dll
+LoadWithFullPath  subModulePath = ..\..\Modules\SandBox/SubModule.xml
+LoadWithFullPath  subModulePath = ..\..\Modules\SandBoxCore/SubModule.xml
+LoadWithFullPath  subModulePath = ..\..\Modules\StoryMode/SubModule.xml
+Init LauncherModsDLLManager
+Total startup time: 2.8520
+Max Dexree of Parallelism is set to: 10
+Playing sound: default
+Setting engine methods at Controller::SetEngineMethodsAsDotNet

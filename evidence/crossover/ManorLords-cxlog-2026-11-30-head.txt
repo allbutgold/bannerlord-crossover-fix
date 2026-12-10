@@ -1,0 +1,100 @@
+Running command: "C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe" /singleplayer _MODULES_*Native*SandBoxCore*Sandbox*StoryMode*CustomBattle*_MODULES_
+Bottle: Manor Lords
+Debug channels: +pid,+process,+module,+loaddll,+seh,+threadname
+Extra environment variables: (null)
+
+Bottle:
+Name: Manor Lords
+Template: win10_64
+Windows Version: win10
+Managed: False
+Arch: win64
+Graphics: DXMT
+ESync: Enabled
+High resolution mode: Disabled
+MSync: Disabled
+Preview: Unavailable
+
+Product:
+CrossOver
+
+Version:
+25.1.1
+
+Install location:
+/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver
+
+Bitness:
+64-bit
+
+Desktop session:
+
+
+Locale:
+Locale: 
+LC_CTYPE: en_US.UTF-8
+
+System Information:
+Chipset Model: Apple M3 Pro
+Type: GPU
+Bus: Built-In
+Total Number of Cores: 12 (6 Performance and 6 Efficiency)
+Vendor: Apple (0x106b)
+Metal Support: Metal 4
+Display Type: Built-in Liquid Retina XDR Display
+Resolution: 3024 x 1964 Retina
+Main Display: Yes
+Mirror: Off
+Online: Yes
+Automatically Adjust Brightness: Yes
+Connection Type: Internal
+Model Name: MacBook Pro
+Model Identifier: Mac15,6
+Model Number: MRX43D/A
+Chip: Apple M3 Pro
+Memory: 18 GB
+System Firmware Version: 20457.1.29
+OS Loader Version: 18000.161.10.701.1
+System Version: macOS 26.7.1 (25G241)
+Kernel Version: Darwin 25.6.0
+Time since boot: 4 days, 23 hours, 39 minutes
+
+Warnings:
+
+Properties:
+
+Libraries:
+
+
+** Mon Nov 30 22:41:16 2026
+Starting '/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/wineloader' '/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/winewrapper.exe' '--new-console' '--workdir' 'C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client' '--start' '--'
+'C:\Program Files (x86)\Steam\steamapps\common\Mount & Blade II Bannerlord\bin\Win64_Shipping_Client\Bannerlord.exe' '/singleplayer' '_MODULES_*Native*SandBoxCore*Sandbox*StoryMode*CustomBattle*_MODULES_'
+
+20705: Grabbing the '/var/folders/XX/XXXXXXXX/T//.wine-501/bottle-0-0.lock' lock
+20705: Got the '/var/folders/XX/XXXXXXXX/T//.wine-501/bottle-0-0.lock' lock
+CXConfig->read(/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/etc/CrossOver.conf)
+CXConfig->read(/Users/USER/Library/Application Support/CrossOver/CrossOver.conf)
+Product version=25.1.1.38624
+CXConfig->read(/Users/USER/Library/Application Support/CrossOver/Bottles/Manor Lords/cxbottle.conf)
+Mode = 'private'
+Bottle environment variables:
+ CX_BOTTLE_CREATOR_APPID -> com.codeweavers.c4.20665
+ WINED3DMETAL -> 1
+ CX_GRAPHICS_BACKEND -> dxmt
+ WINEESYNC -> 1
+Environment:
+  CX_ROOT = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver"
+  CX_BOTTLE = "Manor Lords"
+  WINEPREFIX = "/Users/USER/Library/Application Support/CrossOver/Bottles/Manor Lords"
+  CX_WINDOWS_VERSION = <undefined>
+  PATH = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+  LD_LIBRARY_PATH = <undefined>
+  WINEDLLPATH = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows:/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine/i386-windows:/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine"
+  WINEDLLOVERRIDES = <undefined>
+  LD_PRELOAD = <undefined>
+  LD_ASSUME_KERNEL = <undefined>
+  WINELOADER = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/wineloader"
+  WINESERVER = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/bin/wineserver"
+  WINEDEBUG = "+pid,+process,+module,+loaddll,+seh,+threadname"
+  WINEWRAPPER = "/Users/USER/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/winewrapper.exe"
+  CX_LOG = <undefined>
